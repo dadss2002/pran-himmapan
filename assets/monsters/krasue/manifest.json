@@ -37,6 +37,10 @@
   "special": [
    68,
    68
+  ],
+  "spawn": [
+   68,
+   68
   ]
  },
  "fps": {
@@ -46,7 +50,8 @@
   "hurt": 12,
   "death": 10,
   "idle": 6,
-  "special": 12
+  "special": 12,
+  "spawn": 10
  },
  "anchor": {
   "pose": [
@@ -76,6 +81,10 @@
   "special": [
    34,
    55
+  ],
+  "spawn": [
+   34,
+   54
   ]
  },
  "frames": {
@@ -140,6 +149,16 @@
    "south-west": 4
   },
   "special": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "spawn": {
    "south": 8,
    "south-east": 8,
    "east": 8,
