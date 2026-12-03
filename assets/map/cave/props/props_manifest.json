@@ -402,6 +402,32 @@
   "pixellab_object": "489953a3-2462-4871-8d1a-e927da67b37b",
   "frame": 15
  },
+ "crystal_formation_01": {
+  "size": 160,
+  "bbox": [
+   14,
+   8,
+   146,
+   151
+  ],
+  "opaque": 0.59,
+  "label": "โถงผลึกยักษ์",
+  "pixellab_object": "c1fc88b6-630f-4058-b3c8-3930097ad207",
+  "frame": 0
+ },
+ "crystal_formation_altar": {
+  "size": 160,
+  "bbox": [
+   14,
+   9,
+   150,
+   151
+  ],
+  "opaque": 0.54,
+  "label": "ผลึกยักษ์บนแท่นสลักนาค",
+  "pixellab_object": "c1fc88b6-630f-4058-b3c8-3930097ad207",
+  "frame": 1
+ },
  "crystal_gate": {
   "size": 128,
   "bbox": [
@@ -1688,6 +1714,32 @@
   "label": "กองสมบัติ",
   "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
   "frame": 6
+ },
+ "tunnel_exit_collapsed": {
+  "size": 160,
+  "bbox": [
+   15,
+   19,
+   150,
+   137
+  ],
+  "opaque": 0.79,
+  "label": "ทางออกอุโมงค์ถล่ม",
+  "pixellab_object": "c1fc88b6-630f-4058-b3c8-3930097ad207",
+  "frame": 2
+ },
+ "tunnel_exit_stairs": {
+  "size": 160,
+  "bbox": [
+   13,
+   13,
+   141,
+   149
+  ],
+  "opaque": 0.75,
+  "label": "ทางออกบันไดหิน",
+  "pixellab_object": "c1fc88b6-630f-4058-b3c8-3930097ad207",
+  "frame": 3
  },
  "urn_coins": {
   "size": 64,

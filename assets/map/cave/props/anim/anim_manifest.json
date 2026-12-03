@@ -90,6 +90,15 @@
   "pixellab_object": "10ab0027-c699-47aa-bf44-a637c5b23590",
   "tool": "animate_object v3"
  },
+ "mushroom_green_glow": {
+  "prop": "mushroom_green",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "a0ccc129-f8f2-44ee-8483-b166967185a6",
+  "tool": "animate_object v3"
+ },
  "naga_egg_nest_pulse": {
   "prop": "naga_egg_nest",
   "animation": "pulse",
@@ -106,6 +115,15 @@
   "frame_size": 128,
   "frame_ms": 100,
   "pixellab_object": "68a9a87f-1b15-4806-940c-f643de7d3177",
+  "tool": "animate_object v3"
+ },
+ "naga_shrine_small_candles": {
+  "prop": "naga_shrine_small",
+  "animation": "candles",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "496f89b2-4c30-4e64-aef1-181249966951",
   "tool": "animate_object v3"
  },
  "naga_statue_01_eyes": {

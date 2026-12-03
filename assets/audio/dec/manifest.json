@@ -720,6 +720,106 @@
    "label": "ตลาด/ร้านค้า take 2",
    "prompt": "",
    "downloaded": false
+  },
+  "sfx/smith_hammer.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "cbece3ec-a779-4c80-aa18-4fd7f4f73f20",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ตีเหล็ก (PRAN smith hammer)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/talk_blip.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "2fbf0c38-6316-475d-a2d1-4ce3b9ce33bf",
+   "url": "-",
+   "seconds": 0.5,
+   "gen": 1,
+   "label": "NPC พูด (PRAN talk blip)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/shop_buy.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "3445ebf4-bc22-419f-9584-f2e4ec886a8c",
+   "url": "-",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "ซื้อของ (PRAN shop buy)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/craft_loom.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "57cb5181-36f3-4d1c-8625-6dad4e35efe3",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ทอผ้า (PRAN craft loom)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/rice_pound.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "b252f18d-981e-4537-b8d7-e31e9f7cc2ed",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ตำข้าว (PRAN rice pound)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/temple_bell.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "f404d9bd-86a6-49b2-a8b0-5b046fa29086",
+   "url": "-",
+   "seconds": 3.0,
+   "gen": 2,
+   "label": "ระฆังวัด (PRAN temple bell)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/cave_explore_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "cdee35bf-f853-4c2a-82a9-06e0933b687c",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "สำรวจถ้ำ take 1 (PRAN cave explore)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/cave_explore_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "36d3b0f3-2976-443d-8af2-68d7f430928a",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "สำรวจถ้ำ take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/memory_sad_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "54ca2ff7-522a-4095-adb1-0a6a9ebe472d",
+   "url": "-",
+   "seconds": 80.0,
+   "gen": 10,
+   "label": "เรื่องเศร้า/ความทรงจำ take 1 (PRAN memory sad)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/memory_sad_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "47a30b07-f05f-4b88-a617-f96382fd8351",
+   "url": "-",
+   "seconds": 80.0,
+   "gen": 0,
+   "label": "เรื่องเศร้า/ความทรงจำ take 2",
+   "prompt": "",
+   "downloaded": false
   }
  }
 }

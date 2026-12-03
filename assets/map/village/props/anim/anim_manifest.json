@@ -18,6 +18,24 @@
   "pixellab_object": "9208a244-390a-4a53-957b-3827d9d7e449",
   "tool": "animate_object v3"
  },
+ "boat_01_bob": {
+  "prop": "boat_01",
+  "animation": "bob",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "314db014-4520-4df5-8e19-23eec403c523",
+  "tool": "animate_object v3"
+ },
+ "boat_02_bob": {
+  "prop": "boat_02",
+  "animation": "bob",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "70dfd236-1536-44df-b3a2-bc106e2a9faf",
+  "tool": "animate_object v3"
+ },
  "bodhi_tree_shrine_sway": {
   "prop": "bodhi_tree_shrine",
   "animation": "sway",
@@ -106,6 +124,15 @@
   "frame_size": 128,
   "frame_ms": 100,
   "pixellab_object": "0b2d0775-2ba9-4da8-b24c-5764f27a546b",
+  "tool": "animate_object v3"
+ },
+ "rice_mill_wheel": {
+  "prop": "rice_mill",
+  "animation": "wheel",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "f274e013-6c5b-4b7f-a01c-ace4e2d4f986",
   "tool": "animate_object v3"
  },
  "smithy_01_fire": {
