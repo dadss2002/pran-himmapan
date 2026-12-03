@@ -560,6 +560,166 @@
    "label": "หน้าแรก/หอพราน take 2",
    "prompt": "",
    "downloaded": false
+  },
+  "sfx/amb_village_day.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "cf108726-1de6-4e2d-89f1-6f54de58cd1f",
+   "url": "-",
+   "seconds": 10.0,
+   "gen": 7,
+   "label": "บรรยากาศหมู่บ้านกลางวัน (PRAN amb village day)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/amb_cave.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "dacbeae6-fee1-49da-a797-54d69cb9f15c",
+   "url": "-",
+   "seconds": 10.0,
+   "gen": 7,
+   "label": "บรรยากาศถ้ำ (PRAN amb cave)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/amb_forest.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "d03e72c9-7c76-4aab-84f4-db5389648eeb",
+   "url": "-",
+   "seconds": 10.0,
+   "gen": 7,
+   "label": "บรรยากาศป่า (PRAN amb forest)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/amb_night.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "a2e165a5-8327-4c80-ba16-935bbbdb4f0f",
+   "url": "-",
+   "seconds": 10.0,
+   "gen": 7,
+   "label": "บรรยากาศกลางคืน (PRAN amb night)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/quest_complete.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "92d197cd-f1c7-4d35-908d-1a51507c39b8",
+   "url": "-",
+   "seconds": 3.0,
+   "gen": 2,
+   "label": "เควสต์สำเร็จ (PRAN quest complete)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/warp_teleport.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "a1af85f5-6580-44f9-85a0-4d693ca2c93b",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "วาร์ป (PRAN warp teleport)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/crystal_break.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "d57a8710-c7d9-42e9-a18d-970ff734eefd",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ผลึกแตก (PRAN crystal break)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/waterfall_loop.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "cce0a8af-ef46-4d29-a1ac-a2a5c5c8ff45",
+   "url": "-",
+   "seconds": 4.0,
+   "gen": 3,
+   "label": "น้ำตกวน (PRAN waterfall loop)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/village_night_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "47727588-150b-4d22-8a73-774ba5145f6b",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "หมู่บ้านกลางคืน take 1 (PRAN village night)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/village_night_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "c8f8d0a6-5717-4ab9-9965-fab56a9620fb",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "หมู่บ้านกลางคืน take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/battle_field_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "e0d70bf5-2eab-421e-ac0d-695be3c5c1b8",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "สู้มอนทั่วไป take 1 (PRAN battle field)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/battle_field_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "c37de8b0-25e7-4872-a94e-5266f3336080",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "สู้มอนทั่วไป take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/naga_temple_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "7c6c178a-2378-46d3-b182-f55bfc850ecb",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "วิหารนาค take 1 (PRAN naga temple)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/naga_temple_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "ad46dc4e-2e3c-4954-a41d-74f18319126e",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "วิหารนาค take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/market_shop_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "577603df-cac5-4aa6-a52b-b795ccbfb00a",
+   "url": "-",
+   "seconds": 80.0,
+   "gen": 10,
+   "label": "ตลาด/ร้านค้า take 1 (PRAN market shop)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/market_shop_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "30b85438-ad29-451b-ac05-928a5f96fda1",
+   "url": "-",
+   "seconds": 80.0,
+   "gen": 0,
+   "label": "ตลาด/ร้านค้า take 2",
+   "prompt": "",
+   "downloaded": false
   }
  }
 }

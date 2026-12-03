@@ -1,5 +1,5 @@
 {
- "_doc": "Horizontal strips, frames left to right, 100 ms each (PixelLab default), loop. prop = still image in ../props_manifest.json.",
+ "_doc": "Horizontal strips, frames left to right, 100 ms each (PixelLab default), loop. prop = still image in ../props_manifest.json (same canvas size).",
  "altar_orb_glow": {
   "prop": "altar_orb",
   "animation": "glow",
@@ -27,6 +27,24 @@
   "pixellab_object": "02aa4b57-ed71-4e6c-a765-4daed27105a8",
   "tool": "animate_object v3"
  },
+ "crystal_gate_glow": {
+  "prop": "crystal_gate",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "52347418-792b-4731-87a4-64b68b6894de",
+  "tool": "animate_object v3"
+ },
+ "crystal_violet_01_glow": {
+  "prop": "crystal_violet_01",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "86845d3c-1674-43f3-b883-d063594ac037",
+  "tool": "animate_object v3"
+ },
  "crystal_white_glow": {
   "prop": "crystal_white",
   "animation": "glow",
@@ -34,6 +52,15 @@
   "frame_size": 64,
   "frame_ms": 100,
   "pixellab_object": "c508c7c5-9006-4fe1-9345-178ce5c84b57",
+  "tool": "animate_object v3"
+ },
+ "mushroom_blue_glow": {
+  "prop": "mushroom_blue",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "9370afe8-b92d-414b-b1fe-66aae818a481",
   "tool": "animate_object v3"
  },
  "mushroom_giant_glow": {
@@ -45,6 +72,15 @@
   "pixellab_object": "10ab0027-c699-47aa-bf44-a637c5b23590",
   "tool": "animate_object v3"
  },
+ "naga_egg_nest_pulse": {
+  "prop": "naga_egg_nest",
+  "animation": "pulse",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "b2a58ed5-8695-4393-b722-894e4eef74e0",
+  "tool": "animate_object v3"
+ },
  "naga_statue_01_eyes": {
   "prop": "naga_statue_01",
   "animation": "eyes",
@@ -54,6 +90,15 @@
   "pixellab_object": "63ef938e-5d2f-4ef4-816f-0a0f1677c641",
   "tool": "animate_object v3"
  },
+ "naga_throne_01_glow": {
+  "prop": "naga_throne_01",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 160,
+  "frame_ms": 100,
+  "pixellab_object": "1f3fa534-f680-4acf-b9c2-7c87756029e1",
+  "tool": "animate_object v3"
+ },
  "torch_lit_flicker": {
   "prop": "torch_lit",
   "animation": "flicker",
@@ -61,6 +106,15 @@
   "frame_size": 32,
   "frame_ms": 100,
   "pixellab_object": "562f8c5f-4f0c-41f0-bdca-e17175169e15",
+  "tool": "animate_object v3"
+ },
+ "waterfall_underground_flow": {
+  "prop": "waterfall_underground",
+  "animation": "flow",
+  "frames": 8,
+  "frame_size": 160,
+  "frame_ms": 100,
+  "pixellab_object": "dace042a-eb4e-4b62-93d0-e3ba41e2d67b",
   "tool": "animate_object v3"
  }
 }

@@ -1,5 +1,14 @@
 {
- "_doc": "Horizontal strips, frames left to right, 100 ms each (PixelLab default), loop. prop = still image in ../props_manifest.json.",
+ "_doc": "Horizontal strips, frames left to right, 100 ms each (PixelLab default), loop. prop = still image in ../props_manifest.json (same canvas size).",
+ "bamboo_green_sway": {
+  "prop": "bamboo_green",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "71d9d3c9-5efb-4ba5-946d-e82c23049c1c",
+  "tool": "animate_object v3"
+ },
  "banana_01_sway": {
   "prop": "banana_01",
   "animation": "sway",
@@ -7,6 +16,15 @@
   "frame_size": 64,
   "frame_ms": 100,
   "pixellab_object": "9208a244-390a-4a53-957b-3827d9d7e449",
+  "tool": "animate_object v3"
+ },
+ "bodhi_tree_shrine_sway": {
+  "prop": "bodhi_tree_shrine",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 160,
+  "frame_ms": 100,
+  "pixellab_object": "b52cf4e8-dae3-4b67-9ce2-abf2ac015ceb",
   "tool": "animate_object v3"
  },
  "cookpot_02_cook": {
@@ -25,6 +43,15 @@
   "frame_size": 64,
   "frame_ms": 100,
   "pixellab_object": "bc4c33d9-d0ae-4324-b6a3-aeccfd7190c2",
+  "tool": "animate_object v3"
+ },
+ "lantern_red_sway": {
+  "prop": "lantern_red",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 32,
+  "frame_ms": 100,
+  "pixellab_object": "870196dc-1e10-4b03-baf0-d53182912c89",
   "tool": "animate_object v3"
  },
  "lantern_string_sway": {

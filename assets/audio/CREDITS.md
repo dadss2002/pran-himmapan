@@ -25,5 +25,5 @@ yet: check by ear before use.
 | File | Source | Licence |
 |---|---|---|
 | sfx/monsters/<monster>_{cry,hurt,die}.ogg (naga_noi, krasue, krahang, yaksha, crystal_bat, stone_scorpion, swamp_croc, poison_toad), sfx/monsters/boss_naga_{roar_1,roar_2,hurt,die}.ogg | PixelLab create_sound_effect | PixelLab ToS |
-| sfx/step_{grass,wood,stone,cave,water}.ogg, chest_open, door_open, water_splash, crystal_chime, ui_click_wood, ui_click_metal, ui_confirm, ui_cancel, ui_panel_open, coin_pickup, item_pickup (+ later rows in the manifest) | PixelLab create_sound_effect | PixelLab ToS |
-| music/{village_theme,cave_ambience,forest_explore,boss_naga,victory_sting,title_guild}_{a,b}.ogg | PixelLab create_music (2 takes each) | PixelLab ToS |
+| sfx/step_{grass,wood,stone,cave,water}.ogg, chest_open, door_open, water_splash, crystal_chime, ui_click_wood, ui_click_metal, ui_confirm, ui_cancel, ui_panel_open, coin_pickup, item_pickup, quest_complete, warp_teleport, crystal_break, waterfall_loop, amb_{village_day,cave,forest,night} | PixelLab create_sound_effect | PixelLab ToS |
+| music/{village_theme,cave_ambience,forest_explore,boss_naga,victory_sting,title_guild,village_night,battle_field,naga_temple,market_shop}_{a,b}.ogg | PixelLab create_music (2 takes each) | PixelLab ToS |
