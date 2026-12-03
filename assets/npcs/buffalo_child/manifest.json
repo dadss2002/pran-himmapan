@@ -29,6 +29,10 @@
   "play": [
    64,
    64
+  ],
+  "cheer": [
+   64,
+   64
   ]
  },
  "fps": {
@@ -36,7 +40,8 @@
   "idle": 6,
   "walk": 10,
   "talk": 8,
-  "play": 10
+  "play": 10,
+  "cheer": 10
  },
  "anchor": {
   "pose": [
@@ -56,6 +61,10 @@
    52
   ],
   "play": [
+   32,
+   52
+  ],
+  "cheer": [
    32,
    52
   ]
@@ -102,6 +111,16 @@
    "south-west": 4
   },
   "play": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "cheer": {
    "south": 8,
    "south-east": 8,
    "east": 8,

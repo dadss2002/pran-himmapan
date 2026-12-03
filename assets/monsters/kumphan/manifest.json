@@ -41,6 +41,10 @@
   "charge": [
    80,
    80
+  ],
+  "roar": [
+   80,
+   80
   ]
  },
  "fps": {
@@ -51,7 +55,8 @@
   "death": 10,
   "idle": 6,
   "stomp": 12,
-  "charge": 12
+  "charge": 12,
+  "roar": 10
  },
  "anchor": {
   "pose": [
@@ -83,6 +88,10 @@
    65
   ],
   "charge": [
+   40,
+   65
+  ],
+  "roar": [
    40,
    65
   ]
@@ -159,6 +168,16 @@
    "south-west": 8
   },
   "charge": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "roar": {
    "south": 8,
    "south-east": 8,
    "east": 8,
