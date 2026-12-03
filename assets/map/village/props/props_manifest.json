@@ -1000,6 +1000,32 @@
   "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
   "frame": 52
  },
+ "gate_village_01": {
+  "size": 160,
+  "bbox": [
+   1,
+   4,
+   155,
+   148
+  ],
+  "opaque": 0.53,
+  "label": "ประตูหมู่บ้านพราน",
+  "pixellab_object": "62651a65-bfea-4813-9ec4-dfd5f2f498e9",
+  "frame": 0
+ },
+ "gate_village_02": {
+  "size": 160,
+  "bbox": [
+   3,
+   11,
+   157,
+   149
+  ],
+  "opaque": 0.58,
+  "label": "ประตูหมู่บ้านหลังคาจาก",
+  "pixellab_object": "62651a65-bfea-4813-9ec4-dfd5f2f498e9",
+  "frame": 1
+ },
  "gong_small": {
   "size": 32,
   "bbox": [
@@ -1089,6 +1115,32 @@
   "opaque": 0.55,
   "label": "หินลับมีด",
   "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 3
+ },
+ "hall_council_01": {
+  "size": 160,
+  "bbox": [
+   10,
+   3,
+   148,
+   146
+  ],
+  "opaque": 0.61,
+  "label": "หอประชุมหมู่บ้าน",
+  "pixellab_object": "62651a65-bfea-4813-9ec4-dfd5f2f498e9",
+  "frame": 2
+ },
+ "hall_council_02": {
+  "size": 160,
+  "bbox": [
+   4,
+   2,
+   158,
+   156
+  ],
+  "opaque": 0.67,
+  "label": "หอประชุมหมู่บ้านมีกลอง",
+  "pixellab_object": "62651a65-bfea-4813-9ec4-dfd5f2f498e9",
   "frame": 3
  },
  "hall_hunters_guild": {
