@@ -45,6 +45,10 @@
   "water_breath": [
    172,
    172
+  ],
+  "intro": [
+   172,
+   172
   ]
  },
  "fps": {
@@ -56,7 +60,8 @@
   "idle": 6,
   "tail_sweep": 12,
   "roar": 10,
-  "water_breath": 12
+  "water_breath": 12,
+  "intro": 12
  },
  "anchor": {
   "pose": [
@@ -94,6 +99,10 @@
   "water_breath": [
    86,
    146
+  ],
+  "intro": [
+   86,
+   144
   ]
  },
  "frames": {
@@ -178,6 +187,16 @@
    "south-west": 8
   },
   "water_breath": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "intro": {
    "south": 8,
    "south-east": 8,
    "east": 8,
