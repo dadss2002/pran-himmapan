@@ -132,5 +132,26 @@
    51
   ],
   "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ },
+ "quest_scroll_panel": {
+  "size": [
+   173,
+   232
+  ],
+  "pixellab_ui_asset": "7f2d890a-5956-46e6-b7a5-b814ecab1884"
+ },
+ "skill_bar_5": {
+  "size": [
+   334,
+   75
+  ],
+  "pixellab_ui_asset": "58e85289-b1f1-4d3f-8f83-a6dfa69e215a"
+ },
+ "skill_slot_round": {
+  "size": [
+   55,
+   55
+  ],
+  "pixellab_ui_asset": "58e85289-b1f1-4d3f-8f83-a6dfa69e215a"
  }
 }
