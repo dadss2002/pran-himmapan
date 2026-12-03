@@ -72,10 +72,12 @@ def main():
         name, rest = spec.split("=", 1)
         path, frames, canv = rest.rsplit(":", 2)
         frames = int(frames)
+        canv, _, first = canv.partition("@")  # @<row>: this clip's 5 rows start at that row (rows joined as one sheet)
         canv = [int(v) for v in canv.split(",")]
         C = max(canv)
         sheet = Image.open(path)
-        grid = key(sheet.crop((0, sheet.height - 5 * C, sheet.width, sheet.height)))
+        top = sheet.height - (sheet.height // C) * C + int(first or 0) * C if first else sheet.height - 5 * C
+        grid = key(sheet.crop((0, top, sheet.width, top + 5 * C)))
         strips = {}
         for i, d in enumerate(GEN):
             lift = (C - canv[i]) // 2  # bottom-padded by join -> centre it
