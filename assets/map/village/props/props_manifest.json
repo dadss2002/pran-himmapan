@@ -77,6 +77,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 15
  },
+ "banyan_shrine": {
+  "size": 160,
+  "bbox": [
+   16,
+   10,
+   147,
+   150
+  ],
+  "opaque": 0.59,
+  "label": "ต้นไทรศักดิ์สิทธิ์",
+  "pixellab_object": "24bed328-c605-4147-ae3c-8ffabe745a27",
+  "frame": 3
+ },
  "basket_chilli": {
   "size": 32,
   "bbox": [
@@ -129,6 +142,32 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 3
  },
+ "bell_tower_brick": {
+  "size": 128,
+  "bbox": [
+   27,
+   2,
+   107,
+   122
+  ],
+  "opaque": 0.57,
+  "label": "หอระฆังอิฐ",
+  "pixellab_object": "b6454d22-b10e-4eb4-8c5a-4e5276451abd",
+  "frame": 3
+ },
+ "bell_tower_wood": {
+  "size": 128,
+  "bbox": [
+   33,
+   2,
+   109,
+   121
+  ],
+  "opaque": 0.53,
+  "label": "หอระฆังไม้",
+  "pixellab_object": "b6454d22-b10e-4eb4-8c5a-4e5276451abd",
+  "frame": 2
+ },
  "boat_01": {
   "size": 128,
   "bbox": [
@@ -154,6 +193,19 @@
   "label": "เรือมีประทุน",
   "pixellab_object": "05abf07e-5304-49e8-9d24-4160124da726",
   "frame": 3
+ },
+ "bodhi_tree_shrine": {
+  "size": 160,
+  "bbox": [
+   15,
+   8,
+   150,
+   151
+  ],
+  "opaque": 0.68,
+  "label": "ต้นโพธิ์ผูกผ้าสามสี",
+  "pixellab_object": "24bed328-c605-4147-ae3c-8ffabe745a27",
+  "frame": 2
  },
  "bougainvillea": {
   "size": 64,
@@ -1351,6 +1403,32 @@
   "pixellab_object": "ce2b1276-537a-4c9f-b94c-068b94f305d9",
   "frame": 1
  },
+ "sala_tha_nam": {
+  "size": 128,
+  "bbox": [
+   22,
+   3,
+   114,
+   120
+  ],
+  "opaque": 0.61,
+  "label": "ศาลาท่าน้ำ (มีน้ำติดภาพ)",
+  "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
+  "frame": 2
+ },
+ "shed_storage": {
+  "size": 128,
+  "bbox": [
+   10,
+   12,
+   120,
+   115
+  ],
+  "opaque": 0.69,
+  "label": "โรงเก็บของ",
+  "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
+  "frame": 3
+ },
  "signpost_01": {
   "size": 32,
   "bbox": [
@@ -1520,6 +1598,58 @@
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 9
  },
+ "temple_ubosot_01": {
+  "size": 128,
+  "bbox": [
+   16,
+   5,
+   118,
+   117
+  ],
+  "opaque": 0.63,
+  "label": "โบสถ์เล็ก",
+  "pixellab_object": "b6454d22-b10e-4eb4-8c5a-4e5276451abd",
+  "frame": 0
+ },
+ "temple_ubosot_02": {
+  "size": 128,
+  "bbox": [
+   9,
+   2,
+   122,
+   123
+  ],
+  "opaque": 0.62,
+  "label": "โบสถ์เล็กมีนาค",
+  "pixellab_object": "b6454d22-b10e-4eb4-8c5a-4e5276451abd",
+  "frame": 1
+ },
+ "temple_wihan_01": {
+  "size": 160,
+  "bbox": [
+   6,
+   10,
+   160,
+   145
+  ],
+  "opaque": 0.49,
+  "label": "วิหารวัดหมู่บ้าน",
+  "pixellab_object": "24bed328-c605-4147-ae3c-8ffabe745a27",
+  "frame": 0
+ },
+ "temple_wihan_02": {
+  "size": 160,
+  "bbox": [
+   0,
+   20,
+   154,
+   135
+  ],
+  "opaque": 0.47,
+  "label": "วิหารเก่า",
+  "pixellab_object": "24bed328-c605-4147-ae3c-8ffabe745a27",
+  "frame": 1
+ },
  "tree_mango": {
   "size": 128,
   "bbox": [
@@ -1558,6 +1688,32 @@
   "label": "รางอาหารไม้",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 53
+ },
+ "watchtower_01": {
+  "size": 128,
+  "bbox": [
+   32,
+   5,
+   101,
+   124
+  ],
+  "opaque": 0.54,
+  "label": "หอสังเกตการณ์พราน",
+  "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
+  "frame": 0
+ },
+ "watchtower_02": {
+  "size": 128,
+  "bbox": [
+   18,
+   6,
+   105,
+   123
+  ],
+  "opaque": 0.55,
+  "label": "หอสังเกตการณ์มีกลอง",
+  "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
+  "frame": 1
  },
  "well_01": {
   "size": 128,

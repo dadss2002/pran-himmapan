@@ -324,6 +324,19 @@
   "pixellab_object": "489953a3-2462-4871-8d1a-e927da67b37b",
   "frame": 15
  },
+ "crystal_gate": {
+  "size": 128,
+  "bbox": [
+   3,
+   4,
+   124,
+   121
+  ],
+  "opaque": 0.77,
+  "label": "ประตูผลึก",
+  "pixellab_object": "7a138298-e382-4b20-89a1-1b8e82be9ff3",
+  "frame": 3
+ },
  "crystal_gold": {
   "size": 64,
   "bbox": [
@@ -753,6 +766,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 59
  },
+ "naga_egg_nest": {
+  "size": 128,
+  "bbox": [
+   9,
+   12,
+   121,
+   117
+  ],
+  "opaque": 0.69,
+  "label": "รังไข่นาค",
+  "pixellab_object": "7a138298-e382-4b20-89a1-1b8e82be9ff3",
+  "frame": 2
+ },
  "naga_eggs": {
   "size": 32,
   "bbox": [
@@ -818,6 +844,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 19
  },
+ "naga_skeleton": {
+  "size": 128,
+  "bbox": [
+   5,
+   5,
+   126,
+   123
+  ],
+  "opaque": 0.68,
+  "label": "โครงกระดูกนาคยักษ์",
+  "pixellab_object": "7a138298-e382-4b20-89a1-1b8e82be9ff3",
+  "frame": 0
+ },
  "naga_skin": {
   "size": 32,
   "bbox": [
@@ -830,6 +869,19 @@
   "label": "คราบนาค",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 18
+ },
+ "naga_skull_giant": {
+  "size": 128,
+  "bbox": [
+   4,
+   6,
+   122,
+   121
+  ],
+  "opaque": 0.61,
+  "label": "กะโหลกนาคยักษ์",
+  "pixellab_object": "7a138298-e382-4b20-89a1-1b8e82be9ff3",
+  "frame": 1
  },
  "naga_statue_01": {
   "size": 128,
@@ -855,6 +907,45 @@
   "opaque": 0.5,
   "label": "รูปปั้นนาคขด",
   "pixellab_object": "3d54f862-9cfd-49c6-a299-3908f2cbcd98",
+  "frame": 1
+ },
+ "naga_temple_gate": {
+  "size": 160,
+  "bbox": [
+   3,
+   7,
+   156,
+   156
+  ],
+  "opaque": 0.67,
+  "label": "ประตูวิหารนาค",
+  "pixellab_object": "2dedb672-9a01-4e1e-a1a2-d7b12bbf812b",
+  "frame": 3
+ },
+ "naga_throne_01": {
+  "size": 160,
+  "bbox": [
+   14,
+   4,
+   148,
+   155
+  ],
+  "opaque": 0.58,
+  "label": "บัลลังก์พญานาค",
+  "pixellab_object": "2dedb672-9a01-4e1e-a1a2-d7b12bbf812b",
+  "frame": 0
+ },
+ "naga_throne_02": {
+  "size": 160,
+  "bbox": [
+   13,
+   4,
+   149,
+   154
+  ],
+  "opaque": 0.6,
+  "label": "บัลลังก์พญานาค มีผลึก",
+  "pixellab_object": "2dedb672-9a01-4e1e-a1a2-d7b12bbf812b",
   "frame": 1
  },
  "offering_bowl": {
@@ -1376,6 +1467,19 @@
   "label": "คบไฟดับ",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 41
+ },
+ "waterfall_underground": {
+  "size": 160,
+  "bbox": [
+   6,
+   4,
+   157,
+   156
+  ],
+  "opaque": 0.99,
+  "label": "น้ำตกใต้ดิน (ภาพทึบสี่เหลี่ยม)",
+  "pixellab_object": "2dedb672-9a01-4e1e-a1a2-d7b12bbf812b",
+  "frame": 2
  },
  "web": {
   "size": 32,
