@@ -1,0 +1,66 @@
+{
+ "_doc": "Horizontal strips, frames left to right, 100 ms each (PixelLab default), loop. prop = still image in ../props_manifest.json.",
+ "altar_orb_glow": {
+  "prop": "altar_orb",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "68316388-51a7-4129-8343-fea0732b8ffb",
+  "tool": "animate_object v3"
+ },
+ "crystal_big_glow": {
+  "prop": "crystal_big",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "c2d34b6a-5e6f-42b3-8ad3-c2ced9b338e4",
+  "tool": "animate_object v3"
+ },
+ "crystal_cyan_01_glow": {
+  "prop": "crystal_cyan_01",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "02aa4b57-ed71-4e6c-a765-4daed27105a8",
+  "tool": "animate_object v3"
+ },
+ "crystal_white_glow": {
+  "prop": "crystal_white",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "c508c7c5-9006-4fe1-9345-178ce5c84b57",
+  "tool": "animate_object v3"
+ },
+ "mushroom_giant_glow": {
+  "prop": "mushroom_giant",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "10ab0027-c699-47aa-bf44-a637c5b23590",
+  "tool": "animate_object v3"
+ },
+ "naga_statue_01_eyes": {
+  "prop": "naga_statue_01",
+  "animation": "eyes",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "63ef938e-5d2f-4ef4-816f-0a0f1677c641",
+  "tool": "animate_object v3"
+ },
+ "torch_lit_flicker": {
+  "prop": "torch_lit",
+  "animation": "flicker",
+  "frames": 8,
+  "frame_size": 32,
+  "frame_ms": 100,
+  "pixellab_object": "562f8c5f-4f0c-41f0-bdca-e17175169e15",
+  "tool": "animate_object v3"
+ }
+}

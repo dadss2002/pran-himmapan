@@ -1,0 +1,75 @@
+{
+ "_doc": "Horizontal strips, frames left to right, 100 ms each (PixelLab default), loop. prop = still image in ../props_manifest.json.",
+ "banana_01_sway": {
+  "prop": "banana_01",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "9208a244-390a-4a53-957b-3827d9d7e449",
+  "tool": "animate_object v3"
+ },
+ "cookpot_02_cook": {
+  "prop": "cookpot_02",
+  "animation": "cook",
+  "frames": 8,
+  "frame_size": 32,
+  "frame_ms": 100,
+  "pixellab_object": "205043c0-0f54-4ce0-a278-b064e6504a65",
+  "tool": "animate_object v3"
+ },
+ "lantern_pole_sway": {
+  "prop": "lantern_pole",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "bc4c33d9-d0ae-4324-b6a3-aeccfd7190c2",
+  "tool": "animate_object v3"
+ },
+ "lantern_string_sway": {
+  "prop": "lantern_string",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "fcdbac42-391b-4621-86fd-ad542c38e988",
+  "tool": "animate_object v3"
+ },
+ "palm_coconut_01_sway": {
+  "prop": "palm_coconut_01",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "7d5ed206-1b16-4e95-af2f-cf80dac0e633",
+  "tool": "animate_object v3"
+ },
+ "smithy_01_fire": {
+  "prop": "smithy_01",
+  "animation": "fire",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "aaf0cc9c-375a-41a9-bb65-bf826d2ac0fd",
+  "tool": "animate_object v3"
+ },
+ "spirit_house_01_smoke": {
+  "prop": "spirit_house_01",
+  "animation": "smoke",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "c0445ee7-f33a-4fe6-9610-4d05fb8b2117",
+  "tool": "animate_object v3"
+ },
+ "wind_chime_sway": {
+  "prop": "wind_chime",
+  "animation": "sway",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "f10769a5-caeb-4c16-95bd-9f5fe1998335",
+  "tool": "animate_object v3"
+ }
+}
