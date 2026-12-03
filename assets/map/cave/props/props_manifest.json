@@ -77,6 +77,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 45
  },
+ "block_gold": {
+  "size": 64,
+  "bbox": [
+   2,
+   10,
+   62,
+   59
+  ],
+  "opaque": 0.7,
+  "label": "ก้อนหินสลักทอง",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 11
+ },
  "bone": {
   "size": 32,
   "bbox": [
@@ -129,6 +142,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 38
  },
+ "boulder_crystal": {
+  "size": 64,
+  "bbox": [
+   6,
+   5,
+   59,
+   59
+  ],
+  "opaque": 0.73,
+  "label": "หินผลึกก้อนใหญ่",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 10
+ },
  "bow_broken": {
   "size": 32,
   "bbox": [
@@ -141,6 +167,19 @@
   "label": "ธนูหัก",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 54
+ },
+ "brazier_blue": {
+  "size": 64,
+  "bbox": [
+   10,
+   1,
+   54,
+   63
+  ],
+  "opaque": 0.54,
+  "label": "กระถางไฟสีฟ้า",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 12
  },
  "candle": {
   "size": 32,
@@ -245,6 +284,19 @@
   "label": "โซ่สนิม",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 52
+ },
+ "chest_open_gold": {
+  "size": 64,
+  "bbox": [
+   6,
+   3,
+   60,
+   62
+  ],
+  "opaque": 0.7,
+  "label": "หีบเปิดมีทอง",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 7
  },
  "coins_small": {
   "size": 32,
@@ -558,6 +610,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 46
  },
+ "flowers_glow": {
+  "size": 64,
+  "bbox": [
+   2,
+   6,
+   62,
+   61
+  ],
+  "opaque": 0.62,
+  "label": "ดอกไม้ถ้ำเรือง",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 9
+ },
  "geode": {
   "size": 32,
   "bbox": [
@@ -792,6 +857,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 57
  },
+ "naga_head_broken": {
+  "size": 64,
+  "bbox": [
+   5,
+   2,
+   59,
+   62
+  ],
+  "opaque": 0.7,
+  "label": "เศียรนาคหัก",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 3
+ },
  "naga_head_small": {
   "size": 64,
   "bbox": [
@@ -869,6 +947,19 @@
   "label": "คราบนาค",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 18
+ },
+ "naga_skin_giant": {
+  "size": 64,
+  "bbox": [
+   2,
+   11,
+   62,
+   53
+  ],
+  "opaque": 0.65,
+  "label": "คราบนาคยักษ์",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 8
  },
  "naga_skull_giant": {
   "size": 128,
@@ -1065,6 +1156,19 @@
   "pixellab_object": "1619a122-c089-4d65-a43f-dcba9e65b002",
   "frame": 5
  },
+ "pool_glow": {
+  "size": 64,
+  "bbox": [
+   2,
+   1,
+   62,
+   61
+  ],
+  "opaque": 0.63,
+  "label": "แอ่งน้ำเรือง",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 2
+ },
  "pot_broken": {
   "size": 32,
   "bbox": [
@@ -1116,6 +1220,19 @@
   "label": "หินแบน",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 8
+ },
+ "rock_moss_glow": {
+  "size": 64,
+  "bbox": [
+   2,
+   10,
+   62,
+   54
+  ],
+  "opaque": 0.67,
+  "label": "หินตะไคร่เรือง",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 15
  },
  "rock_small": {
   "size": 32,
@@ -1338,6 +1455,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 63
  },
+ "stalactite_column": {
+  "size": 64,
+  "bbox": [
+   1,
+   0,
+   63,
+   63
+  ],
+  "opaque": 0.5,
+  "label": "เสาหินย้อย",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 0
+ },
  "stalagmite_01": {
   "size": 64,
   "bbox": [
@@ -1416,6 +1546,32 @@
   "pixellab_object": "1619a122-c089-4d65-a43f-dcba9e65b002",
   "frame": 2
  },
+ "stele": {
+  "size": 64,
+  "bbox": [
+   10,
+   2,
+   54,
+   63
+  ],
+  "opaque": 0.75,
+  "label": "ศิลาจารึกนาค",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 5
+ },
+ "stone_lantern": {
+  "size": 64,
+  "bbox": [
+   15,
+   2,
+   49,
+   63
+  ],
+  "opaque": 0.62,
+  "label": "ตะเกียงหินไฟฟ้า",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 4
+ },
  "sword_rusted": {
   "size": 32,
   "bbox": [
@@ -1468,6 +1624,45 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 41
  },
+ "treasure_pile": {
+  "size": 64,
+  "bbox": [
+   2,
+   14,
+   62,
+   59
+  ],
+  "opaque": 0.54,
+  "label": "กองสมบัติ",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 6
+ },
+ "urn_coins": {
+  "size": 64,
+  "bbox": [
+   9,
+   6,
+   57,
+   63
+  ],
+  "opaque": 0.72,
+  "label": "โกศแตกมีเหรียญ",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 13
+ },
+ "vines_glow": {
+  "size": 64,
+  "bbox": [
+   1,
+   0,
+   63,
+   61
+  ],
+  "opaque": 0.61,
+  "label": "เถาวัลย์ดอกเรือง",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 1
+ },
  "waterfall_underground": {
   "size": 160,
   "bbox": [
@@ -1493,5 +1688,18 @@
   "label": "ใยแมงมุม",
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 30
+ },
+ "web_stalagmite": {
+  "size": 64,
+  "bbox": [
+   1,
+   1,
+   64,
+   63
+  ],
+  "opaque": 0.47,
+  "label": "ใยแมงมุมระหว่างหินงอก",
+  "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
+  "frame": 14
  }
 }

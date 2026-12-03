@@ -1,4 +1,56 @@
 {
+ "anvil_stump": {
+  "size": 64,
+  "bbox": [
+   10,
+   6,
+   58,
+   62
+  ],
+  "opaque": 0.63,
+  "label": "ทั่งบนตอไม้",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 2
+ },
+ "archery_target": {
+  "size": 64,
+  "bbox": [
+   8,
+   2,
+   54,
+   63
+  ],
+  "opaque": 0.45,
+  "label": "เป้ายิงธนู",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 9
+ },
+ "axe_stump": {
+  "size": 32,
+  "bbox": [
+   3,
+   2,
+   31,
+   31
+  ],
+  "opaque": 0.51,
+  "label": "ขวานปักตอ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 33
+ },
+ "bamboo_blind": {
+  "size": 32,
+  "bbox": [
+   2,
+   3,
+   30,
+   30
+  ],
+  "opaque": 0.94,
+  "label": "มู่ลี่ไม้ไผ่",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 31
+ },
  "bamboo_gold": {
   "size": 64,
   "bbox": [
@@ -37,6 +89,19 @@
   "label": "รางน้ำไผ่",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 55
+ },
+ "bamboo_poles": {
+  "size": 64,
+  "bbox": [
+   1,
+   8,
+   63,
+   57
+  ],
+  "opaque": 0.58,
+  "label": "กองลำไผ่",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 6
  },
  "banana_01": {
   "size": 64,
@@ -90,6 +155,19 @@
   "pixellab_object": "24bed328-c605-4147-ae3c-8ffabe745a27",
   "frame": 3
  },
+ "barrel": {
+  "size": 32,
+  "bbox": [
+   4,
+   2,
+   28,
+   31
+  ],
+  "opaque": 0.87,
+  "label": "ถังไม้",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 51
+ },
  "basket_chilli": {
   "size": 32,
   "bbox": [
@@ -142,6 +220,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 3
  },
+ "bell_small": {
+  "size": 32,
+  "bbox": [
+   8,
+   2,
+   24,
+   31
+  ],
+  "opaque": 0.5,
+  "label": "กระดิ่งเล็ก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 47
+ },
  "bell_tower_brick": {
   "size": 128,
   "bbox": [
@@ -167,6 +258,32 @@
   "label": "หอระฆังไม้",
   "pixellab_object": "b6454d22-b10e-4eb4-8c5a-4e5276451abd",
   "frame": 2
+ },
+ "bench": {
+  "size": 64,
+  "bbox": [
+   1,
+   7,
+   63,
+   62
+  ],
+  "opaque": 0.53,
+  "label": "ม้านั่งไม้",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 10
+ },
+ "betel_tray": {
+  "size": 32,
+  "bbox": [
+   1,
+   5,
+   31,
+   30
+  ],
+  "opaque": 0.8,
+  "label": "เชี่ยนหมาก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 26
  },
  "boat_01": {
   "size": 128,
@@ -220,6 +337,19 @@
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 7
  },
+ "bowls_stack": {
+  "size": 32,
+  "bbox": [
+   5,
+   4,
+   27,
+   28
+  ],
+  "opaque": 0.82,
+  "label": "กองชามดิน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 1
+ },
  "broom": {
   "size": 32,
   "bbox": [
@@ -245,6 +375,45 @@
   "label": "ถังน้ำไม้",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 18
+ },
+ "bush_small": {
+  "size": 32,
+  "bbox": [
+   3,
+   5,
+   30,
+   29
+  ],
+  "opaque": 0.76,
+  "label": "พุ่มเล็ก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 58
+ },
+ "butterfly": {
+  "size": 32,
+  "bbox": [
+   7,
+   10,
+   25,
+   24
+  ],
+  "opaque": 0.67,
+  "label": "ผีเสื้อ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 63
+ },
+ "candle_coconut": {
+  "size": 32,
+  "bbox": [
+   6,
+   5,
+   26,
+   30
+  ],
+  "opaque": 0.63,
+  "label": "เทียนในกะลา",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 46
  },
  "cart_01": {
   "size": 128,
@@ -272,6 +441,32 @@
   "pixellab_object": "6a465a80-3972-430e-bd59-2472fcfa28bd",
   "frame": 1
  },
+ "cat_sleeping": {
+  "size": 32,
+  "bbox": [
+   2,
+   8,
+   30,
+   26
+  ],
+  "opaque": 0.79,
+  "label": "แมวนอน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 10
+ },
+ "chicken": {
+  "size": 32,
+  "bbox": [
+   5,
+   5,
+   27,
+   29
+  ],
+  "opaque": 0.57,
+  "label": "ไก่",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 7
+ },
  "chicken_coop": {
   "size": 64,
   "bbox": [
@@ -298,6 +493,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 52
  },
+ "cloth_bundle": {
+  "size": 32,
+  "bbox": [
+   2,
+   4,
+   30,
+   28
+  ],
+  "opaque": 0.7,
+  "label": "ห่อผ้า",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 30
+ },
  "coconut_husks": {
   "size": 32,
   "bbox": [
@@ -310,6 +518,19 @@
   "label": "กองกาบมะพร้าว",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 58
+ },
+ "coconut_shells": {
+  "size": 32,
+  "bbox": [
+   1,
+   5,
+   30,
+   29
+  ],
+  "opaque": 0.7,
+  "label": "กองกะลา",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 36
  },
  "coconuts": {
   "size": 32,
@@ -350,6 +571,32 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 13
  },
+ "crate": {
+  "size": 32,
+  "bbox": [
+   4,
+   3,
+   28,
+   31
+  ],
+  "opaque": 1.0,
+  "label": "ลังไม้",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 49
+ },
+ "crate_broken": {
+  "size": 32,
+  "bbox": [
+   2,
+   3,
+   28,
+   31
+  ],
+  "opaque": 0.84,
+  "label": "ลังพัง",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 50
+ },
  "dipper": {
   "size": 32,
   "bbox": [
@@ -362,6 +609,84 @@
   "label": "กะลาตักน้ำ",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 19
+ },
+ "dog_sitting": {
+  "size": 32,
+  "bbox": [
+   7,
+   2,
+   28,
+   30
+  ],
+  "opaque": 0.59,
+  "label": "หมานั่ง",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 11
+ },
+ "dried_fish_string": {
+  "size": 32,
+  "bbox": [
+   1,
+   3,
+   31,
+   30
+  ],
+  "opaque": 0.56,
+  "label": "ปลาแห้งพวง",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 25
+ },
+ "duck": {
+  "size": 32,
+  "bbox": [
+   5,
+   7,
+   27,
+   28
+  ],
+  "opaque": 0.53,
+  "label": "เป็ด",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 9
+ },
+ "durian": {
+  "size": 32,
+  "bbox": [
+   4,
+   3,
+   28,
+   30
+  ],
+  "opaque": 0.69,
+  "label": "ทุเรียน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 21
+ },
+ "egg_basket": {
+  "size": 32,
+  "bbox": [
+   3,
+   3,
+   29,
+   30
+  ],
+  "opaque": 0.71,
+  "label": "ตะกร้าไข่",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 24
+ },
+ "fan_woven": {
+  "size": 32,
+  "bbox": [
+   2,
+   3,
+   28,
+   30
+  ],
+  "opaque": 0.63,
+  "label": "พัดสาน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 3
  },
  "fence_bamboo_01": {
   "size": 64,
@@ -454,6 +779,32 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 57
  },
+ "fern": {
+  "size": 32,
+  "bbox": [
+   2,
+   5,
+   30,
+   29
+  ],
+  "opaque": 0.55,
+  "label": "เฟิร์น",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 57
+ },
+ "fire_pit": {
+  "size": 32,
+  "bbox": [
+   4,
+   1,
+   28,
+   31
+  ],
+  "opaque": 0.46,
+  "label": "กองไฟเล็ก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 37
+ },
  "firewood_01": {
   "size": 32,
   "bbox": [
@@ -479,6 +830,32 @@
   "label": "กองฟืน",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 9
+ },
+ "fish_jump": {
+  "size": 32,
+  "bbox": [
+   6,
+   6,
+   26,
+   27
+  ],
+  "opaque": 0.5,
+  "label": "ปลากระโดด",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 15
+ },
+ "fishing_gear_pile": {
+  "size": 64,
+  "bbox": [
+   2,
+   6,
+   62,
+   58
+  ],
+  "opaque": 0.71,
+  "label": "กองข้องและแห",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 12
  },
  "fishing_net": {
   "size": 32,
@@ -532,6 +909,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 17
  },
+ "flowerbed": {
+  "size": 32,
+  "bbox": [
+   2,
+   4,
+   30,
+   30
+  ],
+  "opaque": 0.86,
+  "label": "แปลงดอกไม้",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 55
+ },
  "frangipani": {
   "size": 64,
   "bbox": [
@@ -545,6 +935,32 @@
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 6
  },
+ "frog_lilypad": {
+  "size": 32,
+  "bbox": [
+   3,
+   9,
+   29,
+   26
+  ],
+  "opaque": 0.75,
+  "label": "กบบนใบบัว",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 12
+ },
+ "garland_hanging": {
+  "size": 32,
+  "bbox": [
+   7,
+   1,
+   25,
+   31
+  ],
+  "opaque": 0.61,
+  "label": "พวงมาลัยแขวน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 29
+ },
  "gate_arch": {
   "size": 64,
   "bbox": [
@@ -557,6 +973,19 @@
   "label": "ซุ้มประตูหมู่บ้าน",
   "pixellab_object": "882f4df4-8050-4730-ae6d-a6f441ee54d4",
   "frame": 5
+ },
+ "gate_small": {
+  "size": 32,
+  "bbox": [
+   1,
+   6,
+   31,
+   28
+  ],
+  "opaque": 0.72,
+  "label": "ประตูรั้วเล็ก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 52
  },
  "gong_small": {
   "size": 32,
@@ -597,6 +1026,19 @@
   "pixellab_object": "5b35932d-f83b-44d7-87d0-e07c653064ab",
   "frame": 1
  },
+ "grass_flowers": {
+  "size": 32,
+  "bbox": [
+   1,
+   2,
+   30,
+   31
+  ],
+  "opaque": 0.63,
+  "label": "กอหญ้ามีดอก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 56
+ },
  "grass_tall_01": {
   "size": 32,
   "bbox": [
@@ -622,6 +1064,19 @@
   "label": "หญ้าสูง",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 43
+ },
+ "grindstone": {
+  "size": 64,
+  "bbox": [
+   5,
+   6,
+   58,
+   60
+  ],
+  "opaque": 0.55,
+  "label": "หินลับมีด",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 3
  },
  "hall_hunters_guild": {
   "size": 160,
@@ -649,6 +1104,19 @@
   "pixellab_object": "882f4df4-8050-4730-ae6d-a6f441ee54d4",
   "frame": 13
  },
+ "hat_on_post": {
+  "size": 32,
+  "bbox": [
+   2,
+   1,
+   30,
+   32
+  ],
+  "opaque": 0.43,
+  "label": "งอบบนเสา",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 43
+ },
  "haystack": {
   "size": 64,
   "bbox": [
@@ -674,6 +1142,19 @@
   "label": "พุ่มรั้วดอกไม้",
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 15
+ },
+ "hen_chicks": {
+  "size": 32,
+  "bbox": [
+   2,
+   3,
+   31,
+   29
+  ],
+  "opaque": 0.54,
+  "label": "แม่ไก่กับลูก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 8
  },
  "herb_patch": {
   "size": 64,
@@ -805,6 +1286,32 @@
   "pixellab_object": "84d2bd69-ecf5-49dd-97a1-9a38c18bd74f",
   "frame": 3
  },
+ "incense_burner": {
+  "size": 32,
+  "bbox": [
+   7,
+   1,
+   25,
+   30
+  ],
+  "opaque": 0.53,
+  "label": "กระถางธูป",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 27
+ },
+ "jackfruit": {
+  "size": 32,
+  "bbox": [
+   4,
+   2,
+   28,
+   29
+  ],
+  "opaque": 0.68,
+  "label": "ขนุน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 22
+ },
  "jackfruit_young": {
   "size": 64,
   "bbox": [
@@ -844,6 +1351,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 1
  },
+ "jar_lotus": {
+  "size": 64,
+  "bbox": [
+   8,
+   6,
+   56,
+   58
+  ],
+  "opaque": 0.79,
+  "label": "โอ่งบัว",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 15
+ },
  "jars_stack": {
   "size": 64,
   "bbox": [
@@ -882,6 +1402,32 @@
   "label": "เตาเผาดิน",
   "pixellab_object": "882f4df4-8050-4730-ae6d-a6f441ee54d4",
   "frame": 12
+ },
+ "kite_bird": {
+  "size": 32,
+  "bbox": [
+   0,
+   2,
+   32,
+   31
+  ],
+  "opaque": 0.38,
+  "label": "ว่าวนก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 5
+ },
+ "lantern_ground": {
+  "size": 32,
+  "bbox": [
+   8,
+   2,
+   24,
+   31
+  ],
+  "opaque": 0.7,
+  "label": "ตะเกียงวางพื้น",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 45
  },
  "lantern_orange": {
   "size": 32,
@@ -948,6 +1494,32 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 54
  },
+ "leaves_pile": {
+  "size": 32,
+  "bbox": [
+   1,
+   6,
+   31,
+   29
+  ],
+  "opaque": 0.56,
+  "label": "กองใบไม้",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 62
+ },
+ "lily_pad": {
+  "size": 32,
+  "bbox": [
+   2,
+   7,
+   30,
+   25
+  ],
+  "opaque": 0.79,
+  "label": "ใบบัว",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 14
+ },
  "lime_pot": {
   "size": 64,
   "bbox": [
@@ -960,6 +1532,45 @@
   "label": "มะนาวในกระถาง",
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 10
+ },
+ "limes": {
+  "size": 32,
+  "bbox": [
+   3,
+   6,
+   29,
+   27
+  ],
+  "opaque": 0.58,
+  "label": "กองมะนาว",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 23
+ },
+ "log_mushrooms": {
+  "size": 64,
+  "bbox": [
+   2,
+   11,
+   62,
+   55
+  ],
+  "opaque": 0.58,
+  "label": "ขอนไม้มีเห็ด",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 14
+ },
+ "loom": {
+  "size": 64,
+  "bbox": [
+   2,
+   2,
+   62,
+   63
+  ],
+  "opaque": 0.58,
+  "label": "กี่ทอผ้า",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 1
  },
  "lotus_bowl": {
   "size": 32,
@@ -974,6 +1585,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 26
  },
+ "lotus_flower": {
+  "size": 32,
+  "bbox": [
+   3,
+   6,
+   29,
+   26
+  ],
+  "opaque": 0.61,
+  "label": "ดอกบัว",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 13
+ },
  "lotus_plants": {
   "size": 64,
   "bbox": [
@@ -986,6 +1610,32 @@
   "label": "กอบัว",
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 12
+ },
+ "machete": {
+  "size": 32,
+  "bbox": [
+   4,
+   2,
+   29,
+   30
+  ],
+  "opaque": 0.34,
+  "label": "มีดพร้า",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 35
+ },
+ "mallet": {
+  "size": 32,
+  "bbox": [
+   2,
+   2,
+   30,
+   30
+  ],
+  "opaque": 0.39,
+  "label": "ค้อนไม้",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 32
  },
  "mango_crate": {
   "size": 32,
@@ -1064,6 +1714,32 @@
   "label": "ครกตำข้าว",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 33
+ },
+ "mushrooms_brown": {
+  "size": 32,
+  "bbox": [
+   3,
+   6,
+   29,
+   27
+  ],
+  "opaque": 0.54,
+  "label": "กอเห็ดสีน้ำตาล",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 61
+ },
+ "notice_board": {
+  "size": 64,
+  "bbox": [
+   3,
+   1,
+   61,
+   63
+  ],
+  "opaque": 0.57,
+  "label": "กระดานประกาศ",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 11
  },
  "offering_tray": {
   "size": 32,
@@ -1221,6 +1897,32 @@
   "pixellab_object": "84d2bd69-ecf5-49dd-97a1-9a38c18bd74f",
   "frame": 2
  },
+ "pier_post": {
+  "size": 64,
+  "bbox": [
+   10,
+   9,
+   58,
+   57
+  ],
+  "opaque": 0.58,
+  "label": "เสาท่าน้ำมีเชือก",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 13
+ },
+ "pineapple": {
+  "size": 32,
+  "bbox": [
+   8,
+   1,
+   24,
+   31
+  ],
+  "opaque": 0.73,
+  "label": "สับปะรด",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 20
+ },
  "pot_flowers": {
   "size": 32,
   "bbox": [
@@ -1246,6 +1948,32 @@
   "label": "กระถางสมุนไพร",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 25
+ },
+ "pot_small": {
+  "size": 32,
+  "bbox": [
+   5,
+   5,
+   27,
+   27
+  ],
+  "opaque": 0.8,
+  "label": "หม้อดินเล็ก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 0
+ },
+ "potter_wheel": {
+  "size": 64,
+  "bbox": [
+   2,
+   12,
+   62,
+   61
+  ],
+  "opaque": 0.7,
+  "label": "แป้นหมุนปั้นหม้อ",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 0
  },
  "puddle": {
   "size": 32,
@@ -1312,6 +2040,32 @@
   "pixellab_object": "6a465a80-3972-430e-bd59-2472fcfa28bd",
   "frame": 2
  },
+ "rack_herbs": {
+  "size": 64,
+  "bbox": [
+   3,
+   1,
+   61,
+   62
+  ],
+  "opaque": 0.53,
+  "label": "ราวตากสมุนไพร",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 4
+ },
+ "rain_barrel": {
+  "size": 64,
+  "bbox": [
+   11,
+   3,
+   53,
+   63
+  ],
+  "opaque": 0.79,
+  "label": "โอ่งรองน้ำฝน",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 5
+ },
  "reeds": {
   "size": 64,
   "bbox": [
@@ -1324,6 +2078,19 @@
   "label": "กอกก",
   "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
   "frame": 13
+ },
+ "rice_bucket": {
+  "size": 32,
+  "bbox": [
+   5,
+   3,
+   27,
+   30
+  ],
+  "opaque": 0.84,
+  "label": "ถังข้าวเปลือก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 17
  },
  "rice_sack": {
   "size": 32,
@@ -1364,6 +2131,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 21
  },
+ "rice_steamer": {
+  "size": 32,
+  "bbox": [
+   4,
+   2,
+   28,
+   31
+  ],
+  "opaque": 0.8,
+  "label": "หวดนึ่งข้าว",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 39
+ },
  "rock_moss": {
   "size": 32,
   "bbox": [
@@ -1376,6 +2156,19 @@
   "label": "หินมีตะไคร่",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 48
+ },
+ "rocks_pair": {
+  "size": 32,
+  "bbox": [
+   2,
+   9,
+   29,
+   24
+  ],
+  "opaque": 0.66,
+  "label": "หินคู่",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 59
  },
  "sala_01": {
   "size": 128,
@@ -1416,6 +2209,45 @@
   "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
   "frame": 2
  },
+ "salt_sack": {
+  "size": 32,
+  "bbox": [
+   5,
+   5,
+   27,
+   28
+  ],
+  "opaque": 0.77,
+  "label": "กระสอบเกลือ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 18
+ },
+ "sandals": {
+  "size": 32,
+  "bbox": [
+   2,
+   6,
+   30,
+   27
+  ],
+  "opaque": 0.73,
+  "label": "รองเท้าแตะ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 41
+ },
+ "saw_log": {
+  "size": 32,
+  "bbox": [
+   2,
+   3,
+   31,
+   30
+  ],
+  "opaque": 0.53,
+  "label": "เลื่อยบนขอน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 34
+ },
  "shed_storage": {
   "size": 128,
   "bbox": [
@@ -1428,6 +2260,32 @@
   "label": "โรงเก็บของ",
   "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
   "frame": 3
+ },
+ "shrine_lamp": {
+  "size": 32,
+  "bbox": [
+   6,
+   2,
+   26,
+   30
+  ],
+  "opaque": 0.63,
+  "label": "ตะเกียงบูชา",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 28
+ },
+ "sign_blank": {
+  "size": 32,
+  "bbox": [
+   2,
+   2,
+   30,
+   30
+  ],
+  "opaque": 0.65,
+  "label": "ป้ายไม้เปล่า",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 48
  },
  "signpost_01": {
   "size": 32,
@@ -1507,6 +2365,19 @@
   "pixellab_object": "882f4df4-8050-4730-ae6d-a6f441ee54d4",
   "frame": 7
  },
+ "spoon_ladle": {
+  "size": 32,
+  "bbox": [
+   6,
+   2,
+   27,
+   30
+  ],
+  "opaque": 0.57,
+  "label": "ทัพพีไม้",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 2
+ },
  "stall_food_01": {
   "size": 128,
   "bbox": [
@@ -1532,6 +2403,32 @@
   "label": "แผงขายของพราน",
   "pixellab_object": "ce2b1276-537a-4c9f-b94c-068b94f305d9",
   "frame": 3
+ },
+ "stepping_stone": {
+  "size": 32,
+  "bbox": [
+   3,
+   9,
+   29,
+   27
+  ],
+  "opaque": 0.81,
+  "label": "หินทางเดิน",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 53
+ },
+ "stepping_stones": {
+  "size": 32,
+  "bbox": [
+   2,
+   8,
+   31,
+   27
+  ],
+  "opaque": 0.58,
+  "label": "หินทางเดินคู่",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 54
  },
  "stool": {
   "size": 32,
@@ -1572,6 +2469,71 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 20
  },
+ "straw_hat": {
+  "size": 32,
+  "bbox": [
+   1,
+   6,
+   31,
+   27
+  ],
+  "opaque": 0.75,
+  "label": "งอบ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 42
+ },
+ "straw_pile": {
+  "size": 32,
+  "bbox": [
+   1,
+   4,
+   31,
+   29
+  ],
+  "opaque": 0.7,
+  "label": "กองฟางเล็ก",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 16
+ },
+ "straw_target": {
+  "size": 64,
+  "bbox": [
+   9,
+   6,
+   57,
+   55
+  ],
+  "opaque": 0.74,
+  "label": "เป้าฟาง",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 8
+ },
+ "stump_moss": {
+  "size": 32,
+  "bbox": [
+   2,
+   4,
+   30,
+   30
+  ],
+  "opaque": 0.69,
+  "label": "ตอไม้มีตะไคร่",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 60
+ },
+ "sugarcane": {
+  "size": 32,
+  "bbox": [
+   1,
+   2,
+   31,
+   31
+  ],
+  "opaque": 0.5,
+  "label": "มัดอ้อย",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 19
+ },
  "table_round": {
   "size": 32,
   "bbox": [
@@ -1584,6 +2546,19 @@
   "label": "โต๊ะกลมเตี้ย",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 11
+ },
+ "takraw_ball": {
+  "size": 32,
+  "bbox": [
+   5,
+   5,
+   27,
+   27
+  ],
+  "opaque": 0.78,
+  "label": "ลูกตะกร้อ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 4
  },
  "taro": {
   "size": 64,
@@ -1650,6 +2625,19 @@
   "pixellab_object": "24bed328-c605-4147-ae3c-8ffabe745a27",
   "frame": 1
  },
+ "toy_buffalo": {
+  "size": 32,
+  "bbox": [
+   2,
+   7,
+   30,
+   29
+  ],
+  "opaque": 0.64,
+  "label": "ควายไม้ของเล่น",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 6
+ },
  "tree_mango": {
   "size": 128,
   "bbox": [
@@ -1676,6 +2664,19 @@
   "pixellab_object": "60750c5f-5e02-4a36-9dd8-ec71987abe82",
   "frame": 3
  },
+ "trophy_rack": {
+  "size": 64,
+  "bbox": [
+   6,
+   2,
+   59,
+   62
+  ],
+  "opaque": 0.42,
+  "label": "ราวเขากวาง",
+  "pixellab_object": "e738b77b-df94-47cf-8765-c2de55d14430",
+  "frame": 7
+ },
  "trough": {
   "size": 32,
   "bbox": [
@@ -1688,6 +2689,19 @@
   "label": "รางอาหารไม้",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 53
+ },
+ "walking_stick": {
+  "size": 32,
+  "bbox": [
+   12,
+   2,
+   22,
+   31
+  ],
+  "opaque": 0.46,
+  "label": "ไม้เท้า",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 44
  },
  "watchtower_01": {
   "size": 128,
@@ -1714,6 +2728,19 @@
   "label": "หอสังเกตการณ์มีกลอง",
   "pixellab_object": "e17bf66f-2522-447e-a84e-a86a401df6fc",
   "frame": 1
+ },
+ "water_gourd": {
+  "size": 32,
+  "bbox": [
+   4,
+   1,
+   28,
+   31
+  ],
+  "opaque": 0.55,
+  "label": "น้ำเต้า",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 40
  },
  "well_01": {
   "size": 128,
@@ -1753,5 +2780,18 @@
   "label": "ราวกระดิ่งลม",
   "pixellab_object": "882f4df4-8050-4730-ae6d-a6f441ee54d4",
   "frame": 15
+ },
+ "wok": {
+  "size": 32,
+  "bbox": [
+   1,
+   4,
+   31,
+   31
+  ],
+  "opaque": 0.69,
+  "label": "กระทะ",
+  "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
+  "frame": 38
  }
 }
