@@ -9,6 +9,24 @@
   "pixellab_object": "68316388-51a7-4129-8343-fea0732b8ffb",
   "tool": "animate_object v3"
  },
+ "brazier_blue_fire": {
+  "prop": "brazier_blue",
+  "animation": "fire",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "d142c0d8-4e6f-4edb-9977-98fef462b3c3",
+  "tool": "animate_object v3"
+ },
+ "cave_mouth_01_glow": {
+  "prop": "cave_mouth_01",
+  "animation": "glow",
+  "frames": 8,
+  "frame_size": 160,
+  "frame_ms": 100,
+  "pixellab_object": "db79f99f-57b1-490a-8094-9755a71c9b33",
+  "tool": "animate_object v3"
+ },
  "crystal_big_glow": {
   "prop": "crystal_big",
   "animation": "glow",
@@ -81,6 +99,15 @@
   "pixellab_object": "b2a58ed5-8695-4393-b722-894e4eef74e0",
   "tool": "animate_object v3"
  },
+ "naga_prok_01_eyes": {
+  "prop": "naga_prok_01",
+  "animation": "eyes",
+  "frames": 8,
+  "frame_size": 128,
+  "frame_ms": 100,
+  "pixellab_object": "68a9a87f-1b15-4806-940c-f643de7d3177",
+  "tool": "animate_object v3"
+ },
  "naga_statue_01_eyes": {
   "prop": "naga_statue_01",
   "animation": "eyes",
@@ -97,6 +124,24 @@
   "frame_size": 160,
   "frame_ms": 100,
   "pixellab_object": "1f3fa534-f680-4acf-b9c2-7c87756029e1",
+  "tool": "animate_object v3"
+ },
+ "pool_glow_ripple": {
+  "prop": "pool_glow",
+  "animation": "ripple",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "b15ab1bb-d89e-403a-a7ba-9d3e8f819f2a",
+  "tool": "animate_object v3"
+ },
+ "stone_lantern_flicker": {
+  "prop": "stone_lantern",
+  "animation": "flicker",
+  "frames": 8,
+  "frame_size": 64,
+  "frame_ms": 100,
+  "pixellab_object": "0a78d73f-18e3-463c-b144-82fde59eea27",
   "tool": "animate_object v3"
  },
  "torch_lit_flicker": {

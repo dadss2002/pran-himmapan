@@ -493,6 +493,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 52
  },
+ "chicken_house_big": {
+  "size": 128,
+  "bbox": [
+   5,
+   5,
+   125,
+   119
+  ],
+  "opaque": 0.69,
+  "label": "เล้าไก่ใหญ่",
+  "pixellab_object": "1fe2d1d6-8fc5-4332-b6fc-980d36020c62",
+  "frame": 2
+ },
  "cloth_bundle": {
   "size": 32,
   "bbox": [
@@ -1273,6 +1286,45 @@
   "pixellab_object": "fe041743-283b-4c72-a34e-63af3877ec9f",
   "frame": 1
  },
+ "house_weaver": {
+  "size": 128,
+  "bbox": [
+   5,
+   3,
+   125,
+   123
+  ],
+  "opaque": 0.69,
+  "label": "เรือนช่างทอผ้า",
+  "pixellab_object": "1fe2d1d6-8fc5-4332-b6fc-980d36020c62",
+  "frame": 0
+ },
+ "hut_fisherman_01": {
+  "size": 128,
+  "bbox": [
+   6,
+   9,
+   126,
+   123
+  ],
+  "opaque": 0.63,
+  "label": "กระท่อมชาวประมง (มีน้ำติดภาพ)",
+  "pixellab_object": "f960b097-96c1-40db-9024-114e92b6d55a",
+  "frame": 0
+ },
+ "hut_fisherman_02": {
+  "size": 128,
+  "bbox": [
+   4,
+   9,
+   128,
+   120
+  ],
+  "opaque": 0.59,
+  "label": "กระท่อมชาวประมงริมท่า",
+  "pixellab_object": "f960b097-96c1-40db-9024-114e92b6d55a",
+  "frame": 1
+ },
  "hut_herbalist": {
   "size": 160,
   "bbox": [
@@ -1884,6 +1936,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 49
  },
+ "pen_buffalo": {
+  "size": 128,
+  "bbox": [
+   5,
+   12,
+   123,
+   117
+  ],
+  "opaque": 0.79,
+  "label": "คอกควาย",
+  "pixellab_object": "1fe2d1d6-8fc5-4332-b6fc-980d36020c62",
+  "frame": 1
+ },
  "pier_dock": {
   "size": 160,
   "bbox": [
@@ -2091,6 +2156,19 @@
   "label": "ถังข้าวเปลือก",
   "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
   "frame": 17
+ },
+ "rice_mill": {
+  "size": 128,
+  "bbox": [
+   5,
+   2,
+   125,
+   117
+  ],
+  "opaque": 0.69,
+  "label": "โรงสีข้าวกังหันน้ำ",
+  "pixellab_object": "f960b097-96c1-40db-9024-114e92b6d55a",
+  "frame": 3
  },
  "rice_sack": {
   "size": 32,
@@ -2402,6 +2480,19 @@
   "opaque": 0.58,
   "label": "แผงขายของพราน",
   "pixellab_object": "ce2b1276-537a-4c9f-b94c-068b94f305d9",
+  "frame": 3
+ },
+ "stall_tea": {
+  "size": 128,
+  "bbox": [
+   5,
+   5,
+   121,
+   121
+  ],
+  "opaque": 0.66,
+  "label": "ร้านน้ำชา",
+  "pixellab_object": "1fe2d1d6-8fc5-4332-b6fc-980d36020c62",
   "frame": 3
  },
  "stepping_stone": {
@@ -2793,5 +2884,18 @@
   "label": "กระทะ",
   "pixellab_object": "21198d26-2c01-4e6a-82b8-3dae95a4be36",
   "frame": 38
+ },
+ "workshop_potter": {
+  "size": 128,
+  "bbox": [
+   6,
+   5,
+   127,
+   113
+  ],
+  "opaque": 0.67,
+  "label": "โรงปั้นหม้อ",
+  "pixellab_object": "f960b097-96c1-40db-9024-114e92b6d55a",
+  "frame": 2
  }
 }

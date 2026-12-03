@@ -181,6 +181,32 @@
   "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
   "frame": 12
  },
+ "bridge_crystal_01": {
+  "size": 128,
+  "bbox": [
+   3,
+   27,
+   125,
+   103
+  ],
+  "opaque": 0.49,
+  "label": "สะพานผลึกข้ามเหว",
+  "pixellab_object": "8b8e0960-c57d-470c-b836-ff8bf86576c1",
+  "frame": 0
+ },
+ "bridge_crystal_stairs": {
+  "size": 128,
+  "bbox": [
+   4,
+   6,
+   124,
+   118
+  ],
+  "opaque": 0.48,
+  "label": "สะพานผลึกมีบันไดหิน",
+  "pixellab_object": "8b8e0960-c57d-470c-b836-ff8bf86576c1",
+  "frame": 1
+ },
  "candle": {
   "size": 32,
   "bbox": [
@@ -922,6 +948,19 @@
   "pixellab_object": "54a701ee-0d46-4bd9-ba37-6eac49ca1cb1",
   "frame": 19
  },
+ "naga_shrine_small": {
+  "size": 128,
+  "bbox": [
+   24,
+   5,
+   112,
+   111
+  ],
+  "opaque": 0.61,
+  "label": "ศาลนาคเล็ก",
+  "pixellab_object": "8b8e0960-c57d-470c-b836-ff8bf86576c1",
+  "frame": 3
+ },
  "naga_skeleton": {
   "size": 128,
   "bbox": [
@@ -1467,6 +1506,19 @@
   "label": "เสาหินย้อย",
   "pixellab_object": "3969c304-4baa-463a-b86d-29aaa7f90fc7",
   "frame": 0
+ },
+ "stalactite_columns": {
+  "size": 128,
+  "bbox": [
+   9,
+   2,
+   119,
+   125
+  ],
+  "opaque": 0.68,
+  "label": "กลุ่มเสาหินย้อย",
+  "pixellab_object": "8b8e0960-c57d-470c-b836-ff8bf86576c1",
+  "frame": 2
  },
  "stalagmite_01": {
   "size": 64,
