@@ -1,4 +1,30 @@
 {
+ "bamboo_gold": {
+  "size": 64,
+  "bbox": [
+   5,
+   2,
+   60,
+   63
+  ],
+  "opaque": 0.56,
+  "label": "กอไผ่สีทอง",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 3
+ },
+ "bamboo_green": {
+  "size": 64,
+  "bbox": [
+   6,
+   2,
+   60,
+   63
+  ],
+  "opaque": 0.61,
+  "label": "กอไผ่เขียว",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 2
+ },
  "bamboo_pipe": {
   "size": 32,
   "bbox": [
@@ -11,6 +37,32 @@
   "label": "รางน้ำไผ่",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 55
+ },
+ "banana_01": {
+  "size": 64,
+  "bbox": [
+   1,
+   1,
+   63,
+   63
+  ],
+  "opaque": 0.44,
+  "label": "ต้นกล้วยมีเครือ",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 0
+ },
+ "banana_02": {
+  "size": 64,
+  "bbox": [
+   2,
+   1,
+   63,
+   63
+  ],
+  "opaque": 0.66,
+  "label": "กอกล้วย",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 1
  },
  "bananas": {
   "size": 32,
@@ -102,6 +154,19 @@
   "label": "เรือมีประทุน",
   "pixellab_object": "05abf07e-5304-49e8-9d24-4160124da726",
   "frame": 3
+ },
+ "bougainvillea": {
+  "size": 64,
+  "bbox": [
+   1,
+   5,
+   63,
+   63
+  ],
+  "opaque": 0.65,
+  "label": "พุ่มเฟื่องฟ้า",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 7
  },
  "broom": {
   "size": 32,
@@ -415,6 +480,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 17
  },
+ "frangipani": {
+  "size": 64,
+  "bbox": [
+   1,
+   1,
+   63,
+   63
+  ],
+  "opaque": 0.47,
+  "label": "ต้นลีลาวดี",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 6
+ },
  "gate_arch": {
   "size": 64,
   "bbox": [
@@ -493,6 +571,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 43
  },
+ "hall_hunters_guild": {
+  "size": 160,
+  "bbox": [
+   10,
+   7,
+   150,
+   152
+  ],
+  "opaque": 0.69,
+  "label": "หอสมาคมพราน",
+  "pixellab_object": "84d2bd69-ecf5-49dd-97a1-9a38c18bd74f",
+  "frame": 0
+ },
  "handcart": {
   "size": 64,
   "bbox": [
@@ -518,6 +609,32 @@
   "label": "กองฟาง",
   "pixellab_object": "882f4df4-8050-4730-ae6d-a6f441ee54d4",
   "frame": 11
+ },
+ "hedge_flower": {
+  "size": 64,
+  "bbox": [
+   2,
+   17,
+   63,
+   58
+  ],
+  "opaque": 0.87,
+  "label": "พุ่มรั้วดอกไม้",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 15
+ },
+ "herb_patch": {
+  "size": 64,
+  "bbox": [
+   2,
+   3,
+   63,
+   62
+  ],
+  "opaque": 0.6,
+  "label": "แปลงตะไคร้สมุนไพร",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 8
  },
  "hibiscus": {
   "size": 32,
@@ -557,6 +674,19 @@
   "label": "จอบพิงเสา",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 22
+ },
+ "house_elder_hunter": {
+  "size": 160,
+  "bbox": [
+   13,
+   6,
+   150,
+   150
+  ],
+  "opaque": 0.66,
+  "label": "เรือนผู้เฒ่าพราน",
+  "pixellab_object": "84d2bd69-ecf5-49dd-97a1-9a38c18bd74f",
+  "frame": 1
  },
  "house_headman_01": {
   "size": 160,
@@ -609,6 +739,32 @@
   "label": "เรือนไทยใต้ถุนสูง มีกล้วย",
   "pixellab_object": "fe041743-283b-4c72-a34e-63af3877ec9f",
   "frame": 1
+ },
+ "hut_herbalist": {
+  "size": 160,
+  "bbox": [
+   24,
+   9,
+   143,
+   144
+  ],
+  "opaque": 0.66,
+  "label": "กระท่อมหมอยา",
+  "pixellab_object": "84d2bd69-ecf5-49dd-97a1-9a38c18bd74f",
+  "frame": 3
+ },
+ "jackfruit_young": {
+  "size": 64,
+  "bbox": [
+   4,
+   1,
+   59,
+   63
+  ],
+  "opaque": 0.55,
+  "label": "ขนุนต้นเล็ก",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 14
  },
  "jar_01": {
   "size": 32,
@@ -740,6 +896,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 54
  },
+ "lime_pot": {
+  "size": 64,
+  "bbox": [
+   11,
+   5,
+   53,
+   63
+  ],
+  "opaque": 0.58,
+  "label": "มะนาวในกระถาง",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 10
+ },
  "lotus_bowl": {
   "size": 32,
   "bbox": [
@@ -752,6 +921,19 @@
   "label": "อ่างบัว",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 26
+ },
+ "lotus_plants": {
+  "size": 64,
+  "bbox": [
+   4,
+   15,
+   61,
+   56
+  ],
+  "opaque": 0.61,
+  "label": "กอบัว",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 12
  },
  "mango_crate": {
   "size": 32,
@@ -870,6 +1052,19 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 31
  },
+ "orchid_post": {
+  "size": 64,
+  "bbox": [
+   10,
+   2,
+   54,
+   62
+  ],
+  "opaque": 0.45,
+  "label": "กล้วยไม้แขวนเสา",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 11
+ },
  "paddle": {
   "size": 32,
   "bbox": [
@@ -882,6 +1077,32 @@
   "label": "ไม้พาย",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 61
+ },
+ "palm_coconut_01": {
+  "size": 128,
+  "bbox": [
+   25,
+   7,
+   106,
+   121
+  ],
+  "opaque": 0.39,
+  "label": "ต้นมะพร้าว",
+  "pixellab_object": "60750c5f-5e02-4a36-9dd8-ec71987abe82",
+  "frame": 0
+ },
+ "palm_coconut_02": {
+  "size": 128,
+  "bbox": [
+   10,
+   8,
+   114,
+   121
+  ],
+  "opaque": 0.37,
+  "label": "มะพร้าวคู่",
+  "pixellab_object": "60750c5f-5e02-4a36-9dd8-ec71987abe82",
+  "frame": 1
  },
  "palm_frond": {
   "size": 32,
@@ -896,6 +1117,32 @@
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 51
  },
+ "palm_young": {
+  "size": 64,
+  "bbox": [
+   2,
+   1,
+   62,
+   63
+  ],
+  "opaque": 0.5,
+  "label": "มะพร้าวต้นเล็ก",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 4
+ },
+ "papaya": {
+  "size": 64,
+  "bbox": [
+   6,
+   1,
+   59,
+   63
+  ],
+  "opaque": 0.43,
+  "label": "ต้นมะละกอ",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 5
+ },
  "pebbles": {
   "size": 32,
   "bbox": [
@@ -908,6 +1155,19 @@
   "label": "ก้อนกรวด",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 49
+ },
+ "pier_dock": {
+  "size": 160,
+  "bbox": [
+   13,
+   15,
+   154,
+   153
+  ],
+  "opaque": 0.53,
+  "label": "ท่าน้ำ (มีน้ำติดภาพ)",
+  "pixellab_object": "84d2bd69-ecf5-49dd-97a1-9a38c18bd74f",
+  "frame": 2
  },
  "pot_flowers": {
   "size": 32,
@@ -999,6 +1259,19 @@
   "label": "ราวตากปลา",
   "pixellab_object": "6a465a80-3972-430e-bd59-2472fcfa28bd",
   "frame": 2
+ },
+ "reeds": {
+  "size": 64,
+  "bbox": [
+   6,
+   3,
+   60,
+   62
+  ],
+  "opaque": 0.56,
+  "label": "กอกก",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 13
  },
  "rice_sack": {
   "size": 32,
@@ -1233,6 +1506,45 @@
   "label": "โต๊ะกลมเตี้ย",
   "pixellab_object": "1a8bac61-4cfa-4e67-a9f7-3637a14e0840",
   "frame": 11
+ },
+ "taro": {
+  "size": 64,
+  "bbox": [
+   2,
+   6,
+   62,
+   62
+  ],
+  "opaque": 0.57,
+  "label": "ต้นบอน",
+  "pixellab_object": "88923d6a-6232-4d1d-ba54-61aab6922fb4",
+  "frame": 9
+ },
+ "tree_mango": {
+  "size": 128,
+  "bbox": [
+   16,
+   7,
+   111,
+   120
+  ],
+  "opaque": 0.65,
+  "label": "ต้นมะม่วง",
+  "pixellab_object": "60750c5f-5e02-4a36-9dd8-ec71987abe82",
+  "frame": 2
+ },
+ "tree_tamarind_swing": {
+  "size": 128,
+  "bbox": [
+   6,
+   6,
+   123,
+   121
+  ],
+  "opaque": 0.65,
+  "label": "ต้นมะขามมีชิงช้า",
+  "pixellab_object": "60750c5f-5e02-4a36-9dd8-ec71987abe82",
+  "frame": 3
  },
  "trough": {
   "size": 32,

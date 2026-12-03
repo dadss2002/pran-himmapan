@@ -285,8 +285,19 @@ create_1_direction_object ชุดสี data/style/bigmap_warm_palette.json + 
 | 2026-12-03 | B4 บ่อน้ำมีหลังคา ×2 + เรือไม้ ×2 (128) | create_1_direction_object | 10 | 10 | 05abf07e-5304-49e8-9d24-4160124da726 |
 | 2026-12-03 | B4 เกวียนควาย ×2 + ราวตากปลา/ตากผ้า ×2 (128) | create_1_direction_object | 10 | 10 | 6a465a80-3972-430e-bd59-2472fcfa28bd |
 | 2026-12-03 | B4 รั้ว/ประตู/ศาลพระภูมิ/ของ 64 (16 ชิ้น) | create_1_direction_object | 10 | 10 | 882f4df4-8050-4730-ae6d-a6f441ee54d4 |
-| 2026-12-03 | B5 ถ้ำ: ผลึก 64 (16 ชิ้น) | create_1_direction_object | 10 | | |
-| 2026-12-03 | B5 ถ้ำ: หินงอก/เสาหัก/กระดูก/เห็ดเรือง 64 (16 ชิ้น) | create_1_direction_object | 10 | | |
-| 2026-12-03 | B5 ถ้ำ: รูปปั้นนาค 128 (4) | create_1_direction_object | 10 | | |
-| 2026-12-03 | B5 ถ้ำ: แท่นบูชา/เสาใหญ่/กองผลึกใหญ่ 128 (4) | create_1_direction_object | 10 | | |
-| 2026-12-03 | B5 ถ้ำ: ปากถ้ำนาค 160 (4) | create_1_direction_object | 15 | | |
+| 2026-12-03 | B5 ถ้ำ: ผลึก 64 (16 ชิ้น) | create_1_direction_object | 10 | 10 | 489953a3-2462-4871-8d1a-e927da67b37b |
+| 2026-12-03 | B5 ถ้ำ: หินงอก/เสาหัก/กระดูก/เห็ดเรือง 64 (16 ชิ้น) | create_1_direction_object | 10 | 10 | 1619a122-c089-4d65-a43f-dcba9e65b002 |
+| 2026-12-03 | B5 ถ้ำ: รูปปั้นนาค 128 (4) | create_1_direction_object | 10 | 10 | 3d54f862-9cfd-49c6-a299-3908f2cbcd98 |
+| 2026-12-03 | B5 ถ้ำ: แท่นบูชา/เสาใหญ่/กองผลึกใหญ่ 128 (4) | create_1_direction_object | 10 | 10 | e5be00be-df14-46be-b977-dcb4c4cade12 |
+| 2026-12-03 | B5 ถ้ำ: ปากถ้ำนาค 160 (4) | create_1_direction_object | 15 | 15 | fe871865-eeb6-4fc5-ad62-3c98f486b89a |
+| | **รวมจริงถึง B5** | | **310** | **310** | get_balance หลัง B5: เหลือ 2,020 (รวมชุด A) |
+| 2026-12-03 | B6 ถ้ำ: เหวมืด ↔ พื้นถ้ำ (ชุดสูง 1.0) | create_topdown_tileset pro 32 | 15 | 15 | 4515a1da-d0f0-4b61-a79d-1503a7553aaf |
+| 2026-12-03 | B6 ถ้ำ: ของเล็ก 32 (64 ชิ้น) | create_1_direction_object | 10 | 10 | 54a701ee-0d46-4bd9-ba37-6eac49ca1cb1 |
+| 2026-12-03 | B6 หมู่บ้าน: ต้นมะพร้าว/กล้วย/มะม่วง 128 (4) | create_1_direction_object | 10 | 10 | 60750c5f-5e02-4a36-9dd8-ec71987abe82 |
+| 2026-12-03 | B6 หมู่บ้าน: ต้นไม้เล็ก/กอไผ่/พุ่ม 64 (16) | create_1_direction_object | 10 | 10 | 88923d6a-6232-4d1d-ba54-61aab6922fb4 |
+| 2026-12-03 | B6 หมู่บ้าน: เรือนพราน/ท่าน้ำ 160 (4) | create_1_direction_object | 15 | 15 | 84d2bd69-ecf5-49dd-97a1-9a38c18bd74f |
+| 2026-12-03 | B7 ไอคอน: ธนู 8 + ลูกศร 8 (48, style ไอคอนเดิม) | create_1_direction_object | 10 | | |
+| 2026-12-03 | B7 ไอคอน: ชุดเกราะ/หมวก/ถุงมือ/รองเท้า 16 | create_1_direction_object | 10 | | |
+| 2026-12-03 | B7 ไอคอน: แหวน 8 + สร้อย/เครื่องราง 8 | create_1_direction_object | 10 | | |
+| 2026-12-03 | B7 ไอคอน: ยา/ของกิน 16 | create_1_direction_object | 10 | | |
+| 2026-12-03 | B7 ไอคอน: ของดรอปมอนใหม่ 16 | create_1_direction_object | 10 | | |
