@@ -90,6 +90,476 @@
    "label": "กระหัง เจ็บ",
    "prompt": "",
    "downloaded": false
+  },
+  "sfx/monsters/krahang_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "94f4ca22-ad6c-4091-b391-56d5cd01aff6",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "กระหัง ตาย (PRAN krahang die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/yaksha_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "a7886688-e850-48e8-9f14-6bae38b18cb4",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "ยักษ์กุมภัณฑ์ ร้อง (PRAN yaksha cry)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/yaksha_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "462ff046-4c35-4894-b677-7ca0325c1b33",
+   "url": "-",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "ยักษ์กุมภัณฑ์ เจ็บ (PRAN yaksha hurt)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/yaksha_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "d916e588-fe78-4c64-8965-864c737698a0",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "ยักษ์กุมภัณฑ์ ตาย (PRAN yaksha die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/crystal_bat_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "38a26a92-da36-4118-8ee6-9aef2f3bd5b0",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ค้างคาวผลึก ร้อง (PRAN crystal_bat cry)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/crystal_bat_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "f07a39ab-7630-477b-841d-36d0b19f33a1",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "ค้างคาวผลึก เจ็บ (PRAN crystal_bat hurt)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/crystal_bat_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "dffed330-02c9-492c-8a60-083fb66453a3",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ค้างคาวผลึก ตาย (PRAN crystal_bat die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/stone_scorpion_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "e638eb6e-9dad-45de-8c7b-3530eaf28f54",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "แมงป่องหิน ร้อง (PRAN stone_scorpion cry)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/stone_scorpion_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "13febc76-9dd7-483c-9ff3-731288e63f8d",
+   "url": "-",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "แมงป่องหิน เจ็บ (PRAN stone_scorpion hurt)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/stone_scorpion_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "0650452e-1008-47a0-8388-6d5f48a93e5f",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "แมงป่องหิน ตาย (PRAN stone_scorpion die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/swamp_croc_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "7f600c66-7250-48d0-94db-0707ad678c9d",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "จระเข้บึง ร้อง (PRAN swamp_croc cry)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/swamp_croc_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "8ac6f9c9-24c4-4e66-abc7-b8d51fe97f22",
+   "url": "-",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "จระเข้บึง เจ็บ (PRAN swamp_croc hurt)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/swamp_croc_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "2d8facd8-0f64-4b6c-84af-bde76e0c9be1",
+   "url": "-",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "จระเข้บึง ตาย (PRAN swamp_croc die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/poison_toad_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "9c91ab69-96b4-4315-b2bb-2af62686215f",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "คางคกพิษ ร้อง (PRAN poison_toad cry)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/poison_toad_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "bd70324e-3f40-4ad1-8826-6d89b08717c1",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "คางคกพิษ เจ็บ (PRAN poison_toad hurt)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/poison_toad_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "f40ad1f0-5b99-4581-a8fd-4eee5ecd61ba",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "คางคกพิษ ตาย (PRAN poison_toad die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/boss_naga_roar_1.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "23e3a54c-874a-43d0-9eb4-b823b291b834",
+   "url": "-",
+   "seconds": 3.0,
+   "gen": 2,
+   "label": "บอสพญานาค คำราม 1 (PRAN boss_naga roar 1)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/boss_naga_roar_2.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "cba2c19b-9ee2-4fc8-a585-1604120596e0",
+   "url": "-",
+   "seconds": 3.0,
+   "gen": 2,
+   "label": "บอสพญานาค คำราม 2 (PRAN boss_naga roar 2)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/boss_naga_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "50c1643c-adaf-410a-a91e-8d348b1302da",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "บอสพญานาค เจ็บ (PRAN boss_naga hurt)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/boss_naga_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "d6946d85-1a5b-450f-9b11-ce7555cfbf9c",
+   "url": "-",
+   "seconds": 3.0,
+   "gen": 2,
+   "label": "บอสพญานาค ตาย (PRAN boss_naga die)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/step_wood.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "1119936d-805f-4e9d-82ff-849cda69b84d",
+   "url": "-",
+   "seconds": 1.2,
+   "gen": 1,
+   "label": "เดินบนพื้นไม้ (PRAN step wood)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/step_stone.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "b64a03de-0ca5-4dd0-beca-5006b00c8766",
+   "url": "-",
+   "seconds": 1.2,
+   "gen": 1,
+   "label": "เดินบนหิน (PRAN step stone)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/step_cave.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "55b7a0e1-8060-4e5f-a75e-ab91c21b5144",
+   "url": "-",
+   "seconds": 1.2,
+   "gen": 1,
+   "label": "เดินในถ้ำ (PRAN step cave)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/step_water.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "5d313f37-7ae9-4ced-bcc6-b81e8c42f6f3",
+   "url": "-",
+   "seconds": 1.2,
+   "gen": 1,
+   "label": "เดินลุยน้ำตื้น (PRAN step water)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/chest_open.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "76df3ddb-a106-4dbc-aeb4-ab457abd4766",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "เปิดหีบ (PRAN chest open)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/door_open.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "222e6433-004b-433a-9414-02359a24aa25",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "เปิดประตูไม้ (PRAN door open)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/water_splash.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "a5029c5c-e6fc-4ca6-a0d6-0ced027ee4da",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "น้ำกระเซ็น (PRAN water splash)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/crystal_chime.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "b785fc42-b069-41e3-9b01-8b4569bacfe4",
+   "url": "-",
+   "seconds": 1.5,
+   "gen": 1,
+   "label": "ผลึกกังวาน (PRAN crystal chime)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/ui_click_wood.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "d8b9dddf-b254-48dd-8a3a-d28f4bdf2b4a",
+   "url": "-",
+   "seconds": 0.5,
+   "gen": 1,
+   "label": "คลิกปุ่มไม้ (PRAN ui click wood)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/ui_click_metal.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "939c2657-5e8c-474d-8d98-b3baa33b18bc",
+   "url": "-",
+   "seconds": 0.5,
+   "gen": 1,
+   "label": "คลิกปุ่มโลหะ (PRAN ui click metal)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/ui_confirm.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "8bec7238-f238-4c93-b664-75ea972b0f71",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "ยืนยัน (PRAN ui confirm)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/ui_cancel.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "d85983e3-5e94-46d2-a502-4c0d9bc45171",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "ยกเลิก (PRAN ui cancel)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/ui_panel_open.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "b3b9909b-94d3-4eb6-9d0f-a783ed804d28",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "เปิดหน้าต่าง (PRAN ui panel open)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/coin_pickup.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "ae6161db-cdbb-48b2-aa63-e222dccd80b2",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "เก็บเหรียญ (PRAN coin pickup)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/item_pickup.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "e239650f-3d3a-4693-a596-98a44b24e1f1",
+   "url": "-",
+   "seconds": 0.8,
+   "gen": 1,
+   "label": "เก็บของ (PRAN item pickup)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/village_theme_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "c65ccb97-e9d4-4afb-aaee-1acec19be9b4",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "เพลงหมู่บ้าน take 1 (PRAN village theme) · 10 gen คิดรวม 2 take",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/village_theme_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "ac7372f6-6a66-4941-b716-ac26cb64851a",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "เพลงหมู่บ้าน take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/cave_ambience_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "0d4465fd-1537-4441-84e9-a16e69a30cd4",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "บรรยากาศถ้ำนาค take 1 (PRAN naga cave ambience)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/cave_ambience_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "e0292ced-213a-4998-95cd-347f59b049ce",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "บรรยากาศถ้ำนาค take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/forest_explore_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "1c0f97c6-553f-480a-85bc-ede2d5080a8d",
+   "url": "-",
+   "seconds": 100.0,
+   "gen": 10,
+   "label": "สำรวจป่า take 1 (PRAN forest exploration)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/forest_explore_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "7f5fbfbd-68d0-41c7-b590-09053b9a3796",
+   "url": "-",
+   "seconds": 100.0,
+   "gen": 0,
+   "label": "สำรวจป่า take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/boss_naga_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "32950421-5ebf-412c-9517-493184c75e17",
+   "url": "-",
+   "seconds": 110.0,
+   "gen": 10,
+   "label": "สู้บอสพญานาค take 1 (PRAN boss naga battle)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/boss_naga_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "41b0c378-0398-4d5c-ae62-d3f926f57631",
+   "url": "-",
+   "seconds": 110.0,
+   "gen": 0,
+   "label": "สู้บอสพญานาค take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/victory_sting_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "e0f14567-b5c4-40e1-b0fa-e216276d0458",
+   "url": "-",
+   "seconds": 15.0,
+   "gen": 10,
+   "label": "ชนะ (สั้น) take 1 (PRAN victory sting)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/victory_sting_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "9d696cf0-0fed-4daa-aa34-564c4099eefa",
+   "url": "-",
+   "seconds": 15.0,
+   "gen": 0,
+   "label": "ชนะ (สั้น) take 2",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/title_guild_a.ogg": {
+   "kind": "music",
+   "pixellab_id": "dd829f07-5912-4b9d-9b23-02f0f97129fb",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 10,
+   "label": "หน้าแรก/หอพราน take 1 (PRAN title guild theme)",
+   "prompt": "",
+   "downloaded": false
+  },
+  "music/title_guild_b.ogg": {
+   "kind": "music",
+   "pixellab_id": "86563b1a-a596-4bd1-961c-f8af8c7546b2",
+   "url": "-",
+   "seconds": 90.0,
+   "gen": 0,
+   "label": "หน้าแรก/หอพราน take 2",
+   "prompt": "",
+   "downloaded": false
   }
  }
 }
