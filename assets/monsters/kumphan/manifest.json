@@ -29,6 +29,14 @@
   "death": [
    80,
    80
+  ],
+  "idle": [
+   80,
+   80
+  ],
+  "stomp": [
+   80,
+   80
   ]
  },
  "fps": {
@@ -36,7 +44,9 @@
   "run": 10,
   "attack": 12,
   "hurt": 12,
-  "death": 10
+  "death": 10,
+  "idle": 6,
+  "stomp": 12
  },
  "anchor": {
   "pose": [
@@ -56,6 +66,14 @@
    65
   ],
   "death": [
+   40,
+   65
+  ],
+  "idle": [
+   40,
+   65
+  ],
+  "stomp": [
    40,
    65
   ]
@@ -102,6 +120,26 @@
    "south-west": 4
   },
   "death": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "idle": {
+   "south": 4,
+   "south-east": 4,
+   "east": 4,
+   "north-east": 4,
+   "north": 4,
+   "north-west": 4,
+   "west": 4,
+   "south-west": 4
+  },
+  "stomp": {
    "south": 8,
    "south-east": 8,
    "east": 8,

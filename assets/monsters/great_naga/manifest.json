@@ -29,6 +29,18 @@
   "death": [
    172,
    172
+  ],
+  "idle": [
+   172,
+   172
+  ],
+  "tail_sweep": [
+   172,
+   172
+  ],
+  "roar": [
+   172,
+   172
   ]
  },
  "fps": {
@@ -36,7 +48,10 @@
   "run": 10,
   "attack": 12,
   "hurt": 12,
-  "death": 10
+  "death": 10,
+  "idle": 6,
+  "tail_sweep": 12,
+  "roar": 10
  },
  "anchor": {
   "pose": [
@@ -58,6 +73,18 @@
   "death": [
    86,
    144
+  ],
+  "idle": [
+   86,
+   145
+  ],
+  "tail_sweep": [
+   86,
+   145
+  ],
+  "roar": [
+   86,
+   143
   ]
  },
  "frames": {
@@ -102,6 +129,36 @@
    "south-west": 4
   },
   "death": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "idle": {
+   "south": 4,
+   "south-east": 4,
+   "east": 4,
+   "north-east": 4,
+   "north": 4,
+   "north-west": 4,
+   "west": 4,
+   "south-west": 4
+  },
+  "tail_sweep": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "roar": {
    "south": 8,
    "south-east": 8,
    "east": 8,
