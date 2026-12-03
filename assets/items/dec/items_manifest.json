@@ -1,0 +1,821 @@
+{
+ "amulet_naga_head": {
+  "size": 48,
+  "bbox": [
+   10,
+   1,
+   38,
+   43
+  ],
+  "opaque": 0.46,
+  "label": "จี้ทองเศียรนาค",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 8
+ },
+ "armor_croc": {
+  "size": 48,
+  "bbox": [
+   1,
+   4,
+   45,
+   44
+  ],
+  "opaque": 0.69,
+  "label": "เกราะหนังจระเข้",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 5
+ },
+ "armor_crystal": {
+  "size": 48,
+  "bbox": [
+   1,
+   5,
+   46,
+   44
+  ],
+  "opaque": 0.62,
+  "label": "เกราะผลึก",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 6
+ },
+ "armor_naga": {
+  "size": 48,
+  "bbox": [
+   0,
+   2,
+   46,
+   45
+  ],
+  "opaque": 0.64,
+  "label": "เกราะเกล็ดนาค",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 4
+ },
+ "armor_yaksha": {
+  "size": 48,
+  "bbox": [
+   1,
+   2,
+   46,
+   47
+  ],
+  "opaque": 0.66,
+  "label": "เกราะเหล็กยักษ์",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 7
+ },
+ "arrow_barbed": {
+  "size": 48,
+  "bbox": [
+   5,
+   6,
+   44,
+   45
+  ],
+  "opaque": 0.19,
+  "label": "ลูกศรเงี่ยง",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 12
+ },
+ "arrow_blessed": {
+  "size": 48,
+  "bbox": [
+   4,
+   6,
+   43,
+   45
+  ],
+  "opaque": 0.16,
+  "label": "ลูกศรเงินสายสิญจน์",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 13
+ },
+ "arrow_bone": {
+  "size": 48,
+  "bbox": [
+   6,
+   5,
+   43,
+   44
+  ],
+  "opaque": 0.21,
+  "label": "ลูกศรหัวกระดูก",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 15
+ },
+ "arrow_bundle": {
+  "size": 48,
+  "bbox": [
+   5,
+   4,
+   45,
+   45
+  ],
+  "opaque": 0.35,
+  "label": "มัดลูกศร",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 14
+ },
+ "arrow_crystal": {
+  "size": 48,
+  "bbox": [
+   5,
+   6,
+   43,
+   45
+  ],
+  "opaque": 0.16,
+  "label": "ลูกศรผลึก",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 8
+ },
+ "arrow_fire": {
+  "size": 48,
+  "bbox": [
+   5,
+   4,
+   43,
+   45
+  ],
+  "opaque": 0.18,
+  "label": "ลูกศรไฟ",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 10
+ },
+ "arrow_naga_fletch": {
+  "size": 48,
+  "bbox": [
+   5,
+   6,
+   43,
+   45
+  ],
+  "opaque": 0.18,
+  "label": "ลูกศรขนเกล็ดนาค",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 11
+ },
+ "arrow_poison": {
+  "size": 48,
+  "bbox": [
+   5,
+   6,
+   43,
+   44
+  ],
+  "opaque": 0.2,
+  "label": "ลูกศรพิษ",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 9
+ },
+ "belt_hunter": {
+  "size": 48,
+  "bbox": [
+   2,
+   8,
+   44,
+   41
+  ],
+  "opaque": 0.6,
+  "label": "เข็มขัดพราน",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 14
+ },
+ "boots_hunter": {
+  "size": 48,
+  "bbox": [
+   3,
+   5,
+   42,
+   46
+  ],
+  "opaque": 0.65,
+  "label": "รองเท้าบู๊ตพราน",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 12
+ },
+ "boots_naga": {
+  "size": 48,
+  "bbox": [
+   3,
+   2,
+   43,
+   46
+  ],
+  "opaque": 0.59,
+  "label": "รองเท้าเกล็ดนาค",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 13
+ },
+ "bow_ancestral": {
+  "size": 48,
+  "bbox": [
+   13,
+   2,
+   35,
+   48
+  ],
+  "opaque": 0.43,
+  "label": "ธนูบรรพบุรุษ",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 7
+ },
+ "bow_black_bamboo": {
+  "size": 48,
+  "bbox": [
+   16,
+   1,
+   33,
+   48
+  ],
+  "opaque": 0.37,
+  "label": "ธนูไผ่ดำ",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 2
+ },
+ "bow_croc_bone": {
+  "size": 48,
+  "bbox": [
+   15,
+   2,
+   37,
+   48
+  ],
+  "opaque": 0.46,
+  "label": "ธนูกระดูกจระเข้",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 5
+ },
+ "bow_crystal": {
+  "size": 48,
+  "bbox": [
+   16,
+   1,
+   35,
+   48
+  ],
+  "opaque": 0.38,
+  "label": "ธนูผลึก",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 1
+ },
+ "bow_garuda": {
+  "size": 48,
+  "bbox": [
+   13,
+   1,
+   37,
+   48
+  ],
+  "opaque": 0.35,
+  "label": "ธนูครุฑ",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 3
+ },
+ "bow_krasue_cursed": {
+  "size": 48,
+  "bbox": [
+   14,
+   2,
+   36,
+   48
+  ],
+  "opaque": 0.41,
+  "label": "ธนูต้องสาปกระสือ",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 4
+ },
+ "bow_naga_horn": {
+  "size": 48,
+  "bbox": [
+   16,
+   1,
+   33,
+   48
+  ],
+  "opaque": 0.38,
+  "label": "ธนูเขานาค",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 0
+ },
+ "bow_yaksha": {
+  "size": 48,
+  "bbox": [
+   14,
+   2,
+   36,
+   48
+  ],
+  "opaque": 0.52,
+  "label": "ธนูยักษ์",
+  "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
+  "frame": 6
+ },
+ "bracer_leather": {
+  "size": 48,
+  "bbox": [
+   5,
+   7,
+   41,
+   40
+  ],
+  "opaque": 0.72,
+  "label": "ปลอกแขนหนัง",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 8
+ },
+ "cloak_dark": {
+  "size": 48,
+  "bbox": [
+   3,
+   2,
+   44,
+   46
+  ],
+  "opaque": 0.72,
+  "label": "ผ้าคลุมลายไทยเงิน",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 15
+ },
+ "coif_naga": {
+  "size": 48,
+  "bbox": [
+   7,
+   4,
+   40,
+   45
+  ],
+  "opaque": 0.6,
+  "label": "ผ้าคลุมหัวเกล็ดนาค",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 2
+ },
+ "drop_croc_hide": {
+  "size": 48,
+  "bbox": [
+   7,
+   6,
+   41,
+   41
+  ],
+  "opaque": 0.65,
+  "label": "หนังจระเข้บึง",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 13
+ },
+ "drop_croc_tooth": {
+  "size": 48,
+  "bbox": [
+   13,
+   6,
+   35,
+   41
+  ],
+  "opaque": 0.65,
+  "label": "ฟันจระเข้",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 14
+ },
+ "drop_crystal_bat_wing": {
+  "size": 48,
+  "bbox": [
+   6,
+   7,
+   42,
+   41
+  ],
+  "opaque": 0.53,
+  "label": "ปีกค้างคาวผลึก",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 9
+ },
+ "drop_crystal_shard": {
+  "size": 48,
+  "bbox": [
+   11,
+   7,
+   38,
+   41
+  ],
+  "opaque": 0.6,
+  "label": "เศษผลึก",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 10
+ },
+ "drop_krahang_feather": {
+  "size": 48,
+  "bbox": [
+   8,
+   6,
+   40,
+   41
+  ],
+  "opaque": 0.43,
+  "label": "ขนกระหัง",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 6
+ },
+ "drop_krahang_winnow": {
+  "size": 48,
+  "bbox": [
+   7,
+   7,
+   40,
+   41
+  ],
+  "opaque": 0.66,
+  "label": "เศษกระด้งกระหัง",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 5
+ },
+ "drop_krasue_hair": {
+  "size": 48,
+  "bbox": [
+   6,
+   6,
+   41,
+   42
+  ],
+  "opaque": 0.46,
+  "label": "ผมกระสือ",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 3
+ },
+ "drop_krasue_light": {
+  "size": 48,
+  "bbox": [
+   12,
+   4,
+   37,
+   42
+  ],
+  "opaque": 0.59,
+  "label": "ดวงไฟกระสือ",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 4
+ },
+ "drop_naga_fang": {
+  "size": 48,
+  "bbox": [
+   12,
+   8,
+   36,
+   40
+  ],
+  "opaque": 0.53,
+  "label": "เขี้ยวนาค",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 1
+ },
+ "drop_naga_pearl": {
+  "size": 48,
+  "bbox": [
+   9,
+   9,
+   40,
+   38
+  ],
+  "opaque": 0.62,
+  "label": "มุกนาค",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 2
+ },
+ "drop_naga_scale": {
+  "size": 48,
+  "bbox": [
+   11,
+   10,
+   38,
+   38
+  ],
+  "opaque": 0.76,
+  "label": "เกล็ดนาค",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 0
+ },
+ "drop_scorpion_plate": {
+  "size": 48,
+  "bbox": [
+   8,
+   6,
+   42,
+   41
+  ],
+  "opaque": 0.71,
+  "label": "กระดองแมงป่องหิน",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 12
+ },
+ "drop_scorpion_stinger": {
+  "size": 48,
+  "bbox": [
+   9,
+   7,
+   38,
+   41
+  ],
+  "opaque": 0.57,
+  "label": "เหล็กในแมงป่องหิน",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 11
+ },
+ "drop_toad_gland": {
+  "size": 48,
+  "bbox": [
+   8,
+   7,
+   39,
+   41
+  ],
+  "opaque": 0.73,
+  "label": "ต่อมพิษคางคก",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 15
+ },
+ "drop_yaksha_spike": {
+  "size": 48,
+  "bbox": [
+   8,
+   7,
+   41,
+   40
+  ],
+  "opaque": 0.42,
+  "label": "หนามกระบองยักษ์",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 8
+ },
+ "drop_yaksha_tusk": {
+  "size": 48,
+  "bbox": [
+   6,
+   6,
+   41,
+   41
+  ],
+  "opaque": 0.46,
+  "label": "งายักษ์กุมภัณฑ์",
+  "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
+  "frame": 7
+ },
+ "gloves_crystal": {
+  "size": 48,
+  "bbox": [
+   4,
+   7,
+   42,
+   41
+  ],
+  "opaque": 0.74,
+  "label": "ถุงมือผลึก",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 10
+ },
+ "gloves_naga": {
+  "size": 48,
+  "bbox": [
+   3,
+   6,
+   43,
+   43
+  ],
+  "opaque": 0.66,
+  "label": "ถุงมือเกล็ดนาค",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 9
+ },
+ "helm_lomphok": {
+  "size": 48,
+  "bbox": [
+   10,
+   2,
+   36,
+   45
+  ],
+  "opaque": 0.48,
+  "label": "หมวกลอมพอกสำริด",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 1
+ },
+ "hood_hunter": {
+  "size": 48,
+  "bbox": [
+   7,
+   5,
+   42,
+   45
+  ],
+  "opaque": 0.71,
+  "label": "หมวกคลุมพราน",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 0
+ },
+ "necklace_croc_teeth": {
+  "size": 48,
+  "bbox": [
+   5,
+   4,
+   43,
+   43
+  ],
+  "opaque": 0.37,
+  "label": "สร้อยฟันจระเข้",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 14
+ },
+ "necklace_naga_pearl": {
+  "size": 48,
+  "bbox": [
+   5,
+   6,
+   43,
+   42
+  ],
+  "opaque": 0.39,
+  "label": "สร้อยมุกนาค",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 15
+ },
+ "necklace_tiger_tooth": {
+  "size": 48,
+  "bbox": [
+   10,
+   1,
+   38,
+   43
+  ],
+  "opaque": 0.34,
+  "label": "สร้อยเขี้ยวเสือ",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 11
+ },
+ "pendant_crystal": {
+  "size": 48,
+  "bbox": [
+   12,
+   0,
+   36,
+   43
+  ],
+  "opaque": 0.39,
+  "label": "จี้ผลึก",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 10
+ },
+ "pendant_garuda": {
+  "size": 48,
+  "bbox": [
+   5,
+   2,
+   43,
+   44
+  ],
+  "opaque": 0.48,
+  "label": "จี้ครุฑทอง",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 13
+ },
+ "ring_amethyst": {
+  "size": 48,
+  "bbox": [
+   10,
+   9,
+   38,
+   40
+  ],
+  "opaque": 0.61,
+  "label": "แหวนเหล็กดำอะเมทิสต์",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 5
+ },
+ "ring_bone_script": {
+  "size": 48,
+  "bbox": [
+   10,
+   11,
+   38,
+   40
+  ],
+  "opaque": 0.64,
+  "label": "แหวนกระดูกจารอักษร",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 2
+ },
+ "ring_crystal": {
+  "size": 48,
+  "bbox": [
+   12,
+   6,
+   36,
+   42
+  ],
+  "opaque": 0.54,
+  "label": "แหวนทองผลึกฟ้า",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 0
+ },
+ "ring_jade": {
+  "size": 48,
+  "bbox": [
+   10,
+   9,
+   38,
+   40
+  ],
+  "opaque": 0.69,
+  "label": "แหวนหยก",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 4
+ },
+ "ring_naga_pearl": {
+  "size": 48,
+  "bbox": [
+   12,
+   8,
+   36,
+   40
+  ],
+  "opaque": 0.55,
+  "label": "แหวนมุกนาค",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 7
+ },
+ "ring_naga_silver": {
+  "size": 48,
+  "bbox": [
+   10,
+   6,
+   38,
+   43
+  ],
+  "opaque": 0.53,
+  "label": "แหวนเงินนาคขด",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 1
+ },
+ "ring_ruby": {
+  "size": 48,
+  "bbox": [
+   11,
+   9,
+   37,
+   42
+  ],
+  "opaque": 0.57,
+  "label": "แหวนทับทิม",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 3
+ },
+ "ring_sacred_thread": {
+  "size": 48,
+  "bbox": [
+   10,
+   9,
+   38,
+   40
+  ],
+  "opaque": 0.53,
+  "label": "แหวนสายสิญจน์",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 6
+ },
+ "sandals_straw": {
+  "size": 48,
+  "bbox": [
+   2,
+   8,
+   45,
+   41
+  ],
+  "opaque": 0.58,
+  "label": "รองเท้าฟาง",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 11
+ },
+ "takrut_cord": {
+  "size": 48,
+  "bbox": [
+   10,
+   1,
+   38,
+   43
+  ],
+  "opaque": 0.4,
+  "label": "ตะกรุดสายดำ",
+  "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
+  "frame": 9
+ },
+ "vest_hunter": {
+  "size": 48,
+  "bbox": [
+   6,
+   3,
+   41,
+   45
+  ],
+  "opaque": 0.72,
+  "label": "เสื้อหนังพราน",
+  "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
+  "frame": 3
+ }
+}
