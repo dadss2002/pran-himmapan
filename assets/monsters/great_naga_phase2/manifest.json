@@ -1,0 +1,153 @@
+{
+ "directions": [
+  "south",
+  "south-east",
+  "east",
+  "north-east",
+  "north",
+  "north-west",
+  "west",
+  "south-west"
+ ],
+ "cell": {
+  "pose": [
+   128,
+   128
+  ],
+  "hurt": [
+   168,
+   168
+  ],
+  "idle": [
+   168,
+   168
+  ],
+  "run": [
+   168,
+   168
+  ],
+  "attack": [
+   168,
+   168
+  ],
+  "roar": [
+   168,
+   168
+  ],
+  "death": [
+   168,
+   168
+  ]
+ },
+ "fps": {
+  "pose": 1,
+  "hurt": 12,
+  "idle": 6,
+  "run": 10,
+  "attack": 12,
+  "roar": 10,
+  "death": 10
+ },
+ "anchor": {
+  "pose": [
+   64,
+   119
+  ],
+  "hurt": [
+   84,
+   139
+  ],
+  "idle": [
+   84,
+   139
+  ],
+  "run": [
+   84,
+   141
+  ],
+  "attack": [
+   84,
+   139
+  ],
+  "roar": [
+   84,
+   141
+  ],
+  "death": [
+   84,
+   139
+  ]
+ },
+ "frames": {
+  "pose": {
+   "south": 1,
+   "south-east": 1,
+   "east": 1,
+   "north-east": 1,
+   "north": 1,
+   "north-west": 1,
+   "west": 1,
+   "south-west": 1
+  },
+  "hurt": {
+   "south": 4,
+   "south-east": 4,
+   "east": 4,
+   "north-east": 4,
+   "north": 4,
+   "north-west": 4,
+   "west": 4,
+   "south-west": 4
+  },
+  "idle": {
+   "south": 4,
+   "south-east": 4,
+   "east": 4,
+   "north-east": 4,
+   "north": 4,
+   "north-west": 4,
+   "west": 4,
+   "south-west": 4
+  },
+  "run": {
+   "south": 6,
+   "south-east": 6,
+   "east": 6,
+   "north-east": 6,
+   "north": 6,
+   "north-west": 6,
+   "west": 6,
+   "south-west": 6
+  },
+  "attack": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "roar": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "death": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  }
+ }
+}
