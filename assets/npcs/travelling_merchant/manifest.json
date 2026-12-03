@@ -21,12 +21,22 @@
   "walk": [
    64,
    64
+  ],
+  "talk": [
+   64,
+   64
+  ],
+  "wave": [
+   64,
+   64
   ]
  },
  "fps": {
   "pose": 1,
   "idle": 6,
-  "walk": 10
+  "walk": 10,
+  "talk": 8,
+  "wave": 10
  },
  "anchor": {
   "pose": [
@@ -38,6 +48,14 @@
    51
   ],
   "walk": [
+   32,
+   51
+  ],
+  "talk": [
+   32,
+   51
+  ],
+  "wave": [
    32,
    51
   ]
@@ -64,6 +82,26 @@
    "south-west": 4
   },
   "walk": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "talk": {
+   "south": 4,
+   "south-east": 4,
+   "east": 4,
+   "north-east": 4,
+   "north": 4,
+   "north-west": 4,
+   "west": 4,
+   "south-west": 4
+  },
+  "wave": {
    "south": 8,
    "south-east": 8,
    "east": 8,
