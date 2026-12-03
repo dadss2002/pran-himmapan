@@ -1,0 +1,13 @@
+{
+ "_doc": "Naga crystal cave palette (set B, 2026-12-03, AI-authored for the owner's 'AI picks' instruction). Keeps the warm big-map shadow and rock ramps so the cave sits in the same world, adds cool cave stone, glowing crystal, underground water, mushroom glow and naga gold.",
+ "shadow": ["#0f0d12", "#1e1a14", "#262230"],
+ "cave_stone": ["#2f2c36", "#3f3b47", "#544f5c", "#6c6674", "#8a8390", "#aaa2ac"],
+ "warm_rock": ["#4f493f", "#6f675a", "#958b78", "#bdb29b"],
+ "crystal_cyan": ["#1d4b5a", "#2a7a8c", "#3fb0bf", "#7fe0e0", "#d2fbf5"],
+ "crystal_violet": ["#3c2a5e", "#5e3f8f", "#8a64c4", "#c3a3f0"],
+ "water": ["#10283a", "#183d52", "#24596e", "#3b7f8f", "#6fb3b8"],
+ "glow_moss": ["#1f3a2a", "#2f6040", "#4f9a5a", "#9ee07a"],
+ "naga_gold": ["#5e4320", "#8f6a2c", "#c8a744", "#f0d27a"],
+ "bone": ["#b8ab92", "#e5dcc6"],
+ "blood_red": ["#6e2424", "#a83a3a"]
+}
