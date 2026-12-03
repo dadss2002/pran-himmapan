@@ -1,0 +1,136 @@
+{
+ "_doc": "UI pieces cut from PixelLab create_ui_asset templates (set B). Bars/panels have no 9-slice margins yet: set them in Godot (NinePatchRect) when used. hud_full_mock.png is a layout mock (the portrait inside is AI art, not the hero sprite).",
+ "button_close": {
+  "size": [
+   50,
+   50
+  ],
+  "pixellab_ui_asset": "c9967666-594a-4564-a093-f193151b8fc3"
+ },
+ "button_hover": {
+  "size": [
+   166,
+   46
+  ],
+  "pixellab_ui_asset": "c9967666-594a-4564-a093-f193151b8fc3"
+ },
+ "button_normal": {
+  "size": [
+   166,
+   46
+  ],
+  "pixellab_ui_asset": "c9967666-594a-4564-a093-f193151b8fc3"
+ },
+ "button_pressed": {
+  "size": [
+   166,
+   46
+  ],
+  "pixellab_ui_asset": "c9967666-594a-4564-a093-f193151b8fc3"
+ },
+ "dialogue_box": {
+  "size": [
+   337,
+   169
+  ],
+  "pixellab_ui_asset": "848d8823-d5b6-4261-880b-161d90a4233b"
+ },
+ "hud_bar_hp": {
+  "size": [
+   236,
+   31
+  ],
+  "pixellab_ui_asset": "b2bd3d6d-e1f1-4b16-aff1-9e2b013d3f35"
+ },
+ "hud_bar_mp": {
+  "size": [
+   209,
+   27
+  ],
+  "pixellab_ui_asset": "b2bd3d6d-e1f1-4b16-aff1-9e2b013d3f35"
+ },
+ "hud_full_mock": {
+  "size": [
+   316,
+   112
+  ],
+  "pixellab_ui_asset": "b2bd3d6d-e1f1-4b16-aff1-9e2b013d3f35"
+ },
+ "hud_portrait_frame": {
+  "size": [
+   94,
+   94
+  ],
+  "pixellab_ui_asset": "b2bd3d6d-e1f1-4b16-aff1-9e2b013d3f35"
+ },
+ "inventory_grid_4x4": {
+  "size": [
+   256,
+   256
+  ],
+  "pixellab_ui_asset": "e2906443-c029-45b3-8c1a-6b88f7394cf9"
+ },
+ "inventory_slot": {
+  "size": [
+   54,
+   54
+  ],
+  "pixellab_ui_asset": "e2906443-c029-45b3-8c1a-6b88f7394cf9"
+ },
+ "minimap_frame": {
+  "size": [
+   231,
+   241
+  ],
+  "pixellab_ui_asset": "cd456f5a-4bbd-4735-b426-8247f5e6de64"
+ },
+ "panel_teak_gold": {
+  "size": [
+   126,
+   126
+  ],
+  "pixellab_ui_asset": "e95f42fa-9f35-4b39-9619-1fa6032dd574"
+ },
+ "pin_boss": {
+  "size": [
+   64,
+   55
+  ],
+  "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ },
+ "pin_cave": {
+  "size": [
+   59,
+   62
+  ],
+  "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ },
+ "pin_quest": {
+  "size": [
+   59,
+   50
+  ],
+  "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ },
+ "pin_shop": {
+  "size": [
+   58,
+   58
+  ],
+  "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ },
+ "pin_village": {
+  "size": [
+   57,
+   57
+  ],
+  "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ },
+ "pin_warp": {
+  "size": [
+   59,
+   51
+  ],
+  "pixellab_ui_asset": "f9fff0c8-dcd4-49b3-9f82-d001e75a085f"
+ }
+}
