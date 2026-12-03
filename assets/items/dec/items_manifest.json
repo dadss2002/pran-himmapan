@@ -168,6 +168,19 @@
   "pixellab_object": "02453a18-0c96-495c-a335-a58d670a348c",
   "frame": 9
  },
+ "balm_tin": {
+  "size": 48,
+  "bbox": [
+   8,
+   14,
+   40,
+   34
+  ],
+  "opaque": 0.75,
+  "label": "ยาหม่องตลับ",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 7
+ },
  "belt_hunter": {
   "size": 48,
   "bbox": [
@@ -323,6 +336,123 @@
   "label": "ปลอกแขนหนัง",
   "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
   "frame": 8
+ },
+ "charm_bone_dice": {
+  "size": 48,
+  "bbox": [
+   4,
+   5,
+   43,
+   43
+  ],
+  "opaque": 0.59,
+  "label": "ลูกเต๋ากระดูก",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 15
+ },
+ "charm_gold_leaf": {
+  "size": 48,
+  "bbox": [
+   7,
+   6,
+   42,
+   42
+  ],
+  "opaque": 0.94,
+  "label": "ทองคำเปลว",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 13
+ },
+ "charm_hunter_deity": {
+  "size": 48,
+  "bbox": [
+   11,
+   2,
+   37,
+   47
+  ],
+  "opaque": 0.61,
+  "label": "รูปเทพพรานสำริด",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 11
+ },
+ "charm_naga_eye": {
+  "size": 48,
+  "bbox": [
+   8,
+   7,
+   40,
+   41
+  ],
+  "opaque": 0.8,
+  "label": "อัญมณีตานาค",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 14
+ },
+ "charm_owl_feather": {
+  "size": 48,
+  "bbox": [
+   5,
+   1,
+   43,
+   47
+  ],
+  "opaque": 0.4,
+  "label": "ขนนกเค้า",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 12
+ },
+ "charm_sacred_thread": {
+  "size": 48,
+  "bbox": [
+   5,
+   7,
+   43,
+   40
+  ],
+  "opaque": 0.63,
+  "label": "สายสิญจน์ข้อมือ",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 10
+ },
+ "charm_takrut": {
+  "size": 48,
+  "bbox": [
+   5,
+   4,
+   43,
+   44
+  ],
+  "opaque": 0.46,
+  "label": "ตะกรุด",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 6
+ },
+ "charm_tiger_fang": {
+  "size": 48,
+  "bbox": [
+   5,
+   2,
+   43,
+   45
+  ],
+  "opaque": 0.4,
+  "label": "เขี้ยวเสือ",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 9
+ },
+ "charm_yant_cloth": {
+  "size": 48,
+  "bbox": [
+   3,
+   4,
+   45,
+   44
+  ],
+  "opaque": 0.95,
+  "label": "ผ้ายันต์",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 7
  },
  "cloak_dark": {
   "size": 48,
@@ -558,6 +688,110 @@
   "pixellab_object": "7cb0a9f6-0baf-47f2-b39e-dc424d180631",
   "frame": 7
  },
+ "elixir_gold": {
+  "size": 48,
+  "bbox": [
+   13,
+   2,
+   36,
+   44
+  ],
+  "opaque": 0.58,
+  "label": "โอสถทอง",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 3
+ },
+ "food_coconut": {
+  "size": 48,
+  "bbox": [
+   11,
+   10,
+   37,
+   40
+  ],
+  "opaque": 0.77,
+  "label": "มะพร้าวน้ำหอม",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 11
+ },
+ "food_dried_meat": {
+  "size": 48,
+  "bbox": [
+   7,
+   7,
+   41,
+   40
+  ],
+  "opaque": 0.5,
+  "label": "เนื้อแห้ง",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 13
+ },
+ "food_grilled_fish": {
+  "size": 48,
+  "bbox": [
+   5,
+   5,
+   43,
+   43
+  ],
+  "opaque": 0.3,
+  "label": "ปลาย่างไม้ไผ่",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 9
+ },
+ "food_honeycomb": {
+  "size": 48,
+  "bbox": [
+   7,
+   8,
+   41,
+   39
+  ],
+  "opaque": 0.73,
+  "label": "รวงผึ้ง",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 14
+ },
+ "food_mango": {
+  "size": 48,
+  "bbox": [
+   11,
+   8,
+   37,
+   39
+  ],
+  "opaque": 0.66,
+  "label": "มะม่วงสุก",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 10
+ },
+ "food_rice_parcel": {
+  "size": 48,
+  "bbox": [
+   7,
+   9,
+   41,
+   39
+  ],
+  "opaque": 0.6,
+  "label": "ข้าวห่อใบตอง",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 12
+ },
+ "food_sticky_rice": {
+  "size": 48,
+  "bbox": [
+   12,
+   8,
+   41,
+   40
+  ],
+  "opaque": 0.76,
+  "label": "ข้าวเหนียวกระติ๊บ",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 8
+ },
  "gloves_crystal": {
   "size": 48,
   "bbox": [
@@ -597,6 +831,123 @@
   "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
   "frame": 1
  },
+ "herb_forest_root": {
+  "size": 48,
+  "bbox": [
+   9,
+   6,
+   38,
+   43
+  ],
+  "opaque": 0.44,
+  "label": "รากไม้ป่า",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 7
+ },
+ "herb_galangal": {
+  "size": 48,
+  "bbox": [
+   7,
+   7,
+   41,
+   42
+  ],
+  "opaque": 0.56,
+  "label": "ข่า",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 2
+ },
+ "herb_holy_basil": {
+  "size": 48,
+  "bbox": [
+   9,
+   6,
+   38,
+   42
+  ],
+  "opaque": 0.45,
+  "label": "กะเพรา",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 3
+ },
+ "herb_kaffir_lime": {
+  "size": 48,
+  "bbox": [
+   9,
+   8,
+   41,
+   41
+  ],
+  "opaque": 0.63,
+  "label": "ใบมะกรูด",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 6
+ },
+ "herb_lemongrass": {
+  "size": 48,
+  "bbox": [
+   8,
+   7,
+   42,
+   42
+  ],
+  "opaque": 0.38,
+  "label": "ตะไคร้",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 0
+ },
+ "herb_moon": {
+  "size": 48,
+  "bbox": [
+   8,
+   10,
+   41,
+   41
+  ],
+  "opaque": 0.52,
+  "label": "สมุนไพรจันทร์เรือง",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 5
+ },
+ "herb_red_lotus": {
+  "size": 48,
+  "bbox": [
+   6,
+   9,
+   43,
+   40
+  ],
+  "opaque": 0.61,
+  "label": "บัวแดง",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 4
+ },
+ "herb_turmeric": {
+  "size": 48,
+  "bbox": [
+   7,
+   11,
+   42,
+   39
+  ],
+  "opaque": 0.69,
+  "label": "ขมิ้น",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 1
+ },
+ "holy_water_jar": {
+  "size": 48,
+  "bbox": [
+   10,
+   7,
+   38,
+   41
+  ],
+  "opaque": 0.77,
+  "label": "น้ำมนต์แก้คำสาป",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 4
+ },
  "hood_hunter": {
   "size": 48,
   "bbox": [
@@ -609,6 +960,32 @@
   "label": "หมวกคลุมพราน",
   "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
   "frame": 0
+ },
+ "incense_herbs": {
+  "size": 48,
+  "bbox": [
+   7,
+   5,
+   41,
+   41
+  ],
+  "opaque": 0.45,
+  "label": "มัดสมุนไพรรมควัน",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 15
+ },
+ "leather_deer": {
+  "size": 48,
+  "bbox": [
+   6,
+   8,
+   41,
+   41
+  ],
+  "opaque": 0.61,
+  "label": "หนังกวางฟอก",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 15
  },
  "necklace_croc_teeth": {
   "size": 48,
@@ -649,6 +1026,84 @@
   "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
   "frame": 11
  },
+ "ore_amethyst": {
+  "size": 48,
+  "bbox": [
+   7,
+   7,
+   41,
+   41
+  ],
+  "opaque": 0.66,
+  "label": "แร่อะเมทิสต์",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 13
+ },
+ "ore_copper": {
+  "size": 48,
+  "bbox": [
+   7,
+   10,
+   41,
+   40
+  ],
+  "opaque": 0.74,
+  "label": "แร่ทองแดง",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 9
+ },
+ "ore_crystal": {
+  "size": 48,
+  "bbox": [
+   9,
+   7,
+   40,
+   41
+  ],
+  "opaque": 0.69,
+  "label": "แร่ผลึก",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 12
+ },
+ "ore_gold_nugget": {
+  "size": 48,
+  "bbox": [
+   8,
+   10,
+   39,
+   40
+  ],
+  "opaque": 0.72,
+  "label": "ก้อนทอง",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 11
+ },
+ "ore_iron": {
+  "size": 48,
+  "bbox": [
+   8,
+   10,
+   41,
+   40
+  ],
+  "opaque": 0.73,
+  "label": "แร่เหล็ก",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 8
+ },
+ "ore_silver": {
+  "size": 48,
+  "bbox": [
+   7,
+   10,
+   41,
+   39
+  ],
+  "opaque": 0.76,
+  "label": "แร่เงิน",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 10
+ },
  "pendant_crystal": {
   "size": 48,
   "bbox": [
@@ -674,6 +1129,331 @@
   "label": "จี้ครุฑทอง",
   "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
   "frame": 13
+ },
+ "potion_antidote": {
+  "size": 48,
+  "bbox": [
+   11,
+   6,
+   35,
+   41
+  ],
+  "opaque": 0.62,
+  "label": "ยาแก้พิษน้ำเต้า",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 2
+ },
+ "potion_hp_large": {
+  "size": 48,
+  "bbox": [
+   11,
+   5,
+   37,
+   42
+  ],
+  "opaque": 0.67,
+  "label": "ยาแดงขวดใหญ่",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 0
+ },
+ "potion_mp_large": {
+  "size": 48,
+  "bbox": [
+   13,
+   3,
+   35,
+   44
+  ],
+  "opaque": 0.61,
+  "label": "ยาน้ำเงินขวดใหญ่",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 1
+ },
+ "quest_amulet_pouch": {
+  "size": 48,
+  "bbox": [
+   12,
+   9,
+   38,
+   39
+  ],
+  "opaque": 0.76,
+  "label": "ถุงเครื่องรางพราน",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 2
+ },
+ "quest_ancestral_bow_piece": {
+  "size": 48,
+  "bbox": [
+   5,
+   3,
+   44,
+   43
+  ],
+  "opaque": 0.19,
+  "label": "ชิ้นธนูบรรพบุรุษ",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 9
+ },
+ "quest_bamboo_message": {
+  "size": 48,
+  "bbox": [
+   6,
+   6,
+   42,
+   42
+  ],
+  "opaque": 0.47,
+  "label": "กระบอกไผ่ใส่สาร",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 10
+ },
+ "quest_elder_token": {
+  "size": 48,
+  "bbox": [
+   10,
+   5,
+   38,
+   40
+  ],
+  "opaque": 0.66,
+  "label": "เหรียญไม้ผู้ใหญ่บ้าน",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 5
+ },
+ "quest_garland": {
+  "size": 48,
+  "bbox": [
+   11,
+   6,
+   37,
+   44
+  ],
+  "opaque": 0.58,
+  "label": "พวงมาลัยมะลิ",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 7
+ },
+ "quest_guild_badge": {
+  "size": 48,
+  "bbox": [
+   7,
+   6,
+   41,
+   40
+  ],
+  "opaque": 0.61,
+  "label": "ตราสมาคมพราน",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 13
+ },
+ "quest_holy_water": {
+  "size": 48,
+  "bbox": [
+   11,
+   8,
+   37,
+   39
+  ],
+  "opaque": 0.77,
+  "label": "โอ่งน้ำมนต์",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 11
+ },
+ "quest_key_crystal": {
+  "size": 48,
+  "bbox": [
+   10,
+   8,
+   39,
+   40
+  ],
+  "opaque": 0.34,
+  "label": "กุญแจผลึก",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 4
+ },
+ "quest_key_naga": {
+  "size": 48,
+  "bbox": [
+   8,
+   5,
+   40,
+   43
+  ],
+  "opaque": 0.28,
+  "label": "กุญแจสำริดเศียรนาค",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 3
+ },
+ "quest_lacquer_box": {
+  "size": 48,
+  "bbox": [
+   7,
+   8,
+   41,
+   39
+  ],
+  "opaque": 0.75,
+  "label": "หีบลงรัก",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 14
+ },
+ "quest_map_scroll": {
+  "size": 48,
+  "bbox": [
+   8,
+   9,
+   40,
+   39
+  ],
+  "opaque": 0.88,
+  "label": "แผนที่เก่า",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 1
+ },
+ "quest_naga_figurine": {
+  "size": 48,
+  "bbox": [
+   11,
+   5,
+   37,
+   40
+  ],
+  "opaque": 0.67,
+  "label": "รูปนาคทอง",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 12
+ },
+ "quest_palm_letter": {
+  "size": 48,
+  "bbox": [
+   7,
+   7,
+   41,
+   42
+  ],
+  "opaque": 0.45,
+  "label": "จดหมายใบลาน",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 0
+ },
+ "quest_prophecy_page": {
+  "size": 48,
+  "bbox": [
+   8,
+   8,
+   40,
+   39
+  ],
+  "opaque": 0.93,
+  "label": "หน้าคำทำนายนาค",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 15
+ },
+ "quest_recipe_book": {
+  "size": 48,
+  "bbox": [
+   6,
+   11,
+   42,
+   37
+  ],
+  "opaque": 0.84,
+  "label": "สมุดข่อยตำรายา",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 6
+ },
+ "quest_temple_bell": {
+  "size": 48,
+  "bbox": [
+   13,
+   6,
+   35,
+   42
+  ],
+  "opaque": 0.62,
+  "label": "กระดิ่งวัด",
+  "pixellab_object": "6038ac75-837c-4b35-86c4-7d6ee900dcd7",
+  "frame": 8
+ },
+ "quiver_bamboo": {
+  "size": 48,
+  "bbox": [
+   3,
+   1,
+   47,
+   48
+  ],
+  "opaque": 0.39,
+  "label": "กระบอกลูกศรไผ่",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 0
+ },
+ "quiver_croc": {
+  "size": 48,
+  "bbox": [
+   3,
+   1,
+   48,
+   48
+  ],
+  "opaque": 0.48,
+  "label": "กระบอกลูกศรหนังจระเข้",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 5
+ },
+ "quiver_crystal": {
+  "size": 48,
+  "bbox": [
+   5,
+   1,
+   47,
+   47
+  ],
+  "opaque": 0.44,
+  "label": "กระบอกลูกศรผลึก",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 2
+ },
+ "quiver_lacquer": {
+  "size": 48,
+  "bbox": [
+   3,
+   2,
+   47,
+   48
+  ],
+  "opaque": 0.38,
+  "label": "กระบอกลูกศรลงรักลายไทย",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 4
+ },
+ "quiver_naga": {
+  "size": 48,
+  "bbox": [
+   2,
+   1,
+   47,
+   48
+  ],
+  "opaque": 0.45,
+  "label": "กระบอกลูกศรเกล็ดนาค",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 1
+ },
+ "quiver_tiger": {
+  "size": 48,
+  "bbox": [
+   2,
+   2,
+   47,
+   47
+  ],
+  "opaque": 0.47,
+  "label": "กระบอกลูกศรหนังเสือ",
+  "pixellab_object": "79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac",
+  "frame": 3
  },
  "ring_amethyst": {
   "size": 48,
@@ -805,6 +1585,19 @@
   "pixellab_object": "1d10151a-a400-40b3-8ec9-e2d758fa4085",
   "frame": 9
  },
+ "tonic_speed": {
+  "size": 48,
+  "bbox": [
+   8,
+   4,
+   41,
+   41
+  ],
+  "opaque": 0.45,
+  "label": "ยาเร็วกระบอกไผ่",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 5
+ },
  "vest_hunter": {
   "size": 48,
   "bbox": [
@@ -817,5 +1610,31 @@
   "label": "เสื้อหนังพราน",
   "pixellab_object": "a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2",
   "frame": 3
+ },
+ "vial_naga_tear": {
+  "size": 48,
+  "bbox": [
+   15,
+   6,
+   33,
+   42
+  ],
+  "opaque": 0.59,
+  "label": "น้ำตานาค",
+  "pixellab_object": "6bf178bd-e330-4b25-a689-df176006f9b5",
+  "frame": 6
+ },
+ "wood_teak": {
+  "size": 48,
+  "bbox": [
+   7,
+   8,
+   41,
+   41
+  ],
+  "opaque": 0.67,
+  "label": "ท่อนสัก",
+  "pixellab_object": "1d4f961f-e7c2-4624-95a9-1f7aac6f7a40",
+  "frame": 14
  }
 }

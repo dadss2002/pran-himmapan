@@ -1,0 +1,95 @@
+{
+ "_doc": "PixelLab audio for set B (2026-12-03). url = PixelLab CDN; fetch_audio.sh downloads and converts to mono Ogg Vorbis. Licence: PixelLab ToS (generated with the owner's subscription).",
+ "clips": {
+  "sfx/step_grass.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "843c8403-954a-496a-abe2-4997081b335a",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/e91eac69-e861-4a5f-9f72-00fbe7324b10/pran-step-grass.wav",
+   "seconds": 1.2,
+   "gen": 1,
+   "label": "เดินบนหญ้า",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/naga_noi_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "8d6941c9-92be-4ebc-b604-bfa9f22b7acd",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/9fc8064e-83d1-4ddf-8648-4e21a905d49f/pran-naga-noi-cry.wav",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "นาคน้อย ร้อง",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/naga_noi_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "4b49f971-4330-4e6c-9691-5b14afa77967",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/9622814a-9d8a-46f2-a735-c5ade867d063/pran-naga-noi-hurt.wav",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "นาคน้อย เจ็บ",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/naga_noi_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "9d54c27c-9868-4214-8f44-8b743458f844",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/c5782dd6-4469-48b1-a882-a2f1d919a442/pran-naga-noi-die.wav",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "นาคน้อย ตาย",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/krasue_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "852f33db-f90e-4a61-bd91-66070b17e982",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/f54f1f6e-b004-4b4e-b993-9cce87d9e22a/pran-krasue-cry.wav",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "กระสือ ร้อง",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/krasue_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "a579a0f9-8c6e-481b-b586-5a4ac387a221",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/85af32fa-d41e-4955-a1cb-cfbde4659efc/pran-krasue-hurt.wav",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "กระสือ เจ็บ",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/krasue_die.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "11871e72-4895-47aa-a8c3-3f4a00c81436",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/40bba248-6a17-4253-ad66-113586a87696/pran-krasue-die.wav",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "กระสือ ตาย",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/krahang_cry.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "402b27f7-b19f-4c54-ae47-640601006e4b",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/85a91904-e246-4362-bda9-b4f6c3c71061/pran-krahang-cry.wav",
+   "seconds": 2.0,
+   "gen": 2,
+   "label": "กระหัง ร้อง",
+   "prompt": "",
+   "downloaded": false
+  },
+  "sfx/monsters/krahang_hurt.ogg": {
+   "kind": "sfx",
+   "pixellab_id": "7078b550-be11-4de9-9b70-abb06cd9965e",
+   "url": "https://backblaze.pixellab.ai/file/pixellab-characters/audio/5edffed1-7496-43cc-a729-585afc1bf115/3c16742c-a82e-4ce6-997e-5026ca4e0570/pran-krahang-hurt.wav",
+   "seconds": 1.0,
+   "gen": 1,
+   "label": "กระหัง เจ็บ",
+   "prompt": "",
+   "downloaded": false
+  }
+ }
+}

@@ -299,12 +299,12 @@ create_1_direction_object ชุดสี data/style/bigmap_warm_palette.json + 
 | 2026-12-03 | B7 ไอคอน: ธนู 8 + ลูกศร 8 (48, style ไอคอนเดิม) | create_1_direction_object | 10 | 10 | 02453a18-0c96-495c-a335-a58d670a348c |
 | 2026-12-03 | B7 ไอคอน: ชุดเกราะ/หมวก/ถุงมือ/รองเท้า 16 | create_1_direction_object | 10 | 10 | a6ceac56-3d2c-4cd8-8b17-ff1e2c1d9bc2 |
 | 2026-12-03 | B7 ไอคอน: แหวน 8 + สร้อย/เครื่องราง 8 | create_1_direction_object | 10 | 10 | 1d10151a-a400-40b3-8ec9-e2d758fa4085 |
-| 2026-12-03 | B7 ไอคอน: ยา/ของกิน 16 | create_1_direction_object | 10 | | |
+| 2026-12-03 | B7 ไอคอน: ยา/ของกิน 16 | create_1_direction_object | 10 | 10 | 6bf178bd-e330-4b25-a689-df176006f9b5 |
 | 2026-12-03 | B7 ไอคอน: ของดรอปมอนใหม่ 16 | create_1_direction_object | 10 | 10 | 7cb0a9f6-0baf-47f2-b39e-dc424d180631 |
-| 2026-12-03 | B8 ไอคอน: สมุนไพร 8 + แร่/วัสดุ 8 | create_1_direction_object | 10 | | |
-| 2026-12-03 | B8 ไอคอน: ของเควสต์ 16 | create_1_direction_object | 10 | | |
-| 2026-12-03 | B8 ไอคอน: กระบอกลูกศร 6 + เครื่องรางพราน 10 | create_1_direction_object | 10 | | |
-| 2026-12-03 | B9 UI: กรอบหน้าต่างไม้ขอบทองลายไทย 256 | create_ui_asset | 10 | | |
+| 2026-12-03 | B8 ไอคอน: สมุนไพร 8 + แร่/วัสดุ 8 | create_1_direction_object | 10 | 10 | 1d4f961f-e7c2-4624-95a9-1f7aac6f7a40 |
+| 2026-12-03 | B8 ไอคอน: ของเควสต์ 16 | create_1_direction_object | 10 | 10 | 6038ac75-837c-4b35-86c4-7d6ee900dcd7 |
+| 2026-12-03 | B8 ไอคอน: กระบอกลูกศร 6 + เครื่องรางพราน 10 | create_1_direction_object | 10 | 10 | 79fa3ea0-63a9-46e1-9f9c-6c3ba4f0b5ac |
+| 2026-12-03 | B9 UI: กรอบหน้าต่างไม้ขอบทองลายไทย 256 | create_ui_asset | 10 | 10 | e95f42fa-9f35-4b39-9619-1fa6032dd574 |
 | 2026-12-03 | B10 เสียงทดสอบ: เดินบนหญ้า 1.2 วิ | create_sound_effect | 1 | 1 | 843c8403-954a-496a-abe2-4997081b335a |
 | 2026-12-03 | B10 เสียงมอนใหม่ 8 ชนิด × (ร้อง 2 วิ + เจ็บ 1 วิ + ตาย 2 วิ) = 24 คลิป | create_sound_effect | 40 | | ดู assets/audio/dec/manifest.json |
 | 2026-12-03 | B10 เสียงบอสพญานาค: คำราม 3 วิ ×2 + เจ็บ + ตาย 3 วิ | create_sound_effect | 9 | | |
