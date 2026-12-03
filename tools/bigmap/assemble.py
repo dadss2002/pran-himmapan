@@ -59,7 +59,7 @@ FULL[GRASS] = ((PATH, GRASS), STD[(True,) * 4])
 # optional full-tile variants (create_tiles_pro): file var_<terrain>.png (8 per row) + keep list
 import os
 VAR = {}
-for terr, keep in ((STONE, [0, 1, 2, 3, 4, 6, 8, 10, 11, 12, 14, 15]), (ARENA, None)):
+for terr, keep in ((STONE, [0, 1, 2, 4, 5, 7, 9, 12, 14]), (ARENA, None)):
     f = f"{TILES}/var_{terr if terr != STONE else 'temple'}.png"
     if os.path.exists(f):
         vs = Image.open(f).convert("RGBA")
@@ -68,10 +68,10 @@ for terr, keep in ((STONE, [0, 1, 2, 3, 4, 6, 8, 10, 11, 12, 14, 15]), (ARENA, N
         VAR[terr] = [vs.crop(((i % (vs.width // T)) * T, (i // (vs.width // T)) * T, (i % (vs.width // T)) * T + T, (i // (vs.width // T)) * T + T)) for i in keep]
 VAR_RATE = 0.35
 # owner 2026-11-22 ("แก้พื้น 0 gen"): temple and arena floors read as a repeating grid, so they take variants more
-# often and mirror: STONE only left-right (a vertical flip breaks the brick courses, checked by eye), ARENA both ways
-# (flagstones without a clear light direction). ARENA at 0.5: 0.6 looked cluttered with dark cracks and twigs.
-RATE = {STONE: 0.6, ARENA: 0.5}
-FLIPS = {STONE: 1, ARENA: 3}       # allowed flip bits for base and variant tiles
+# often and mirror both ways (irregular flagstones: since the round-4 temple floor, STONE too; checked by eye).
+# 0.5 for both: 0.6 looked cluttered (arena cracks and twigs).
+RATE = {STONE: 0.5, ARENA: 0.5}
+FLIPS = {STONE: 3, ARENA: 3}       # allowed flip bits for base and variant tiles
 cliff_sheet = Image.open(f"{TILES}/t5_rock_cliff.png").convert("RGBA")
 CLIFF_TILES = []
 for line in open(f"{TILES}/t5_meta.txt"):
