@@ -3,7 +3,7 @@
 
 Each block: N. <id>, then the 8 poses, then every animation as rows (S, E, N, W) at 2x on a mid-grey
 backdrop, so off-model frames, wrong facings and mirrored sides are easy to see.
-  python3 tools/dec_art_review.py docs/preview/dec-art/A1_monsters.png assets/monsters/naga_hatchling ...
+  python3 tools/dec_art_review.py [--only hurt,death] docs/preview/dec-art/A1_monsters.png assets/monsters/naga_hatchling ...
 """
 import json
 import os
@@ -16,7 +16,7 @@ S = 2
 ROWS = ["south", "east", "north"]  # west = mirrored east
 
 
-def block(path, n):
+def block(path, n, only=None):
     m = json.load(open(os.path.join(path, "manifest.json")))
     parts = []
     c = m["cell"]["pose"][0]
@@ -25,7 +25,7 @@ def block(path, n):
         pose.paste(Image.open(os.path.join(path, f"pose_{d}.png")), (i * c, 0))
     parts.append(("pose S SE E NE N NW W SW", pose))
     for anim in m["frames"]:
-        if anim == "pose":
+        if anim == "pose" or (only and anim not in only):
             continue
         for d in ROWS:
             parts.append((f"{anim} {d} ({m['frames'][anim][d]}f)", Image.open(os.path.join(path, f"{anim}_{d}.png"))))
@@ -44,8 +44,12 @@ def block(path, n):
 
 
 def main():
-    dst, dirs = sys.argv[1], sys.argv[2:]
-    blocks = [block(p, i + 1) for i, p in enumerate(dirs)]
+    args = sys.argv[1:]
+    only = None
+    if args[0] == "--only":  # e.g. --only hurt,death
+        only, args = set(args[1].split(",")), args[2:]
+    dst, dirs = args[0], args[1:]
+    blocks = [block(p, i + 1, only) for i, p in enumerate(dirs)]
     w = max(b.width for b in blocks)
     sheet = Image.new("RGBA", (w, sum(b.height + 6 for b in blocks)), (30, 30, 30, 255))
     y = 0

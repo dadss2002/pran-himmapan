@@ -21,12 +21,22 @@
   "attack": [
    68,
    68
+  ],
+  "hurt": [
+   68,
+   68
+  ],
+  "death": [
+   68,
+   68
   ]
  },
  "fps": {
   "pose": 1,
   "run": 12,
-  "attack": 12
+  "attack": 12,
+  "hurt": 12,
+  "death": 10
  },
  "anchor": {
   "pose": [
@@ -38,6 +48,14 @@
    49
   ],
   "attack": [
+   34,
+   50
+  ],
+  "hurt": [
+   34,
+   50
+  ],
+  "death": [
    34,
    50
   ]
@@ -64,6 +82,26 @@
    "south-west": 6
   },
   "attack": {
+   "south": 8,
+   "south-east": 8,
+   "east": 8,
+   "north-east": 8,
+   "north": 8,
+   "north-west": 8,
+   "west": 8,
+   "south-west": 8
+  },
+  "hurt": {
+   "south": 4,
+   "south-east": 4,
+   "east": 4,
+   "north-east": 4,
+   "north": 4,
+   "north-west": 4,
+   "west": 4,
+   "south-west": 4
+  },
+  "death": {
    "south": 8,
    "south-east": 8,
    "east": 8,
